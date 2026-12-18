@@ -2,3 +2,8 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# Private/runtime files required by the weekly labs
+DATA/users.txt
+DATA/app.db
+.streamlit/secrets.toml

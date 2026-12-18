@@ -1,501 +1,501 @@
 time,place,mag,mag_type,depth_km,significance,tsunami
-2026-11-28 13:24:18,"16 km NNW of Hetch Hetchy Reservoir, CA",2.98,ml,5.26000022888184,137,0
-2026-11-28 13:15:06,"62 km NNW of Yelizovo, Russia",6.7,mww,188.422,691,1
-2026-11-28 11:10:50,"282 km ESE of Chiniak, Alaska",3.3,ml,10.0,168,0
-2026-11-28 11:07:21,"46 km S of Tobelo, Indonesia",4.7,mb,161.068,340,0
-2026-11-28 10:53:26,"30 km WNW of Jeffrey City, Wyoming",2.5,ml,5.0,96,0
-2026-11-28 09:16:40,"132 km E of Neiafu, Tonga",4.6,mb,10.0,326,0
-2026-11-28 08:38:33,"15 km SSE of Pearsall, Texas",3.0,ml,7.913,139,0
-2026-11-28 08:30:38,"154 km WSW of Banda Aceh, Indonesia",4.5,mb,33.891,312,0
-2026-11-28 07:10:48,"34 km SE of Malaga, New Mexico",2.7,ml,8.254,112,0
-2026-11-28 06:11:42,"10 km WSW of Point MacKenzie, Alaska",4.0,ml,39.5,656,1
-2026-11-28 05:57:06,"17 km WNW of Hāwī, Hawaii",3.25,ml,31.39,165,0
-2026-11-28 05:24:12,"167 km SSW of Akhiok, Alaska",2.8,ml,73.3,121,0
-2026-11-28 03:46:46,"22 km NNE of Susitna North, Alaska",2.8,ml,56.3,121,0
-2026-11-28 03:33:28,"10 km SSW of San Lucas, CA",3.24,ml,8.1899995803833,166,0
-2026-11-28 03:08:28,"216 km NNW of Kuril’sk, Russia",4.2,mb,357.811,271,0
-2026-11-28 02:59:07,"207 km SE of Chiniak, Alaska",3.1,ml,10.0,148,0
-2026-11-28 02:55:35,"26 km NNW of Cuya, Chile",4.6,mb,78.805,326,0
-2026-11-28 02:25:05,"93 km W of San Antonio de los Cobres, Argentina",5.2,mww,174.617,416,0
-2026-11-28 01:36:46,"130 km NE of Bitung, Indonesia",4.7,mb,55.237,340,0
-2026-11-28 01:17:42,"73 km NNW of Phôngsali, Laos",5.1,mww,10.0,401,0
-2026-11-28 01:08:45,"167 km N of Hicks Bay, New Zealand",4.8,mb,10.0,354,0
-2026-11-28 00:20:19,"Volcano Islands, Japan region",4.4,mb,295.053,298,0
-2026-11-28 00:06:03,"69 km N of Tierras Nuevas Poniente, Puerto Rico",3.16,md,23.38,154,0
-2026-11-28 00:01:29,"17 km S of Nixon, Texas",3.1,ml,6.8255,148,0
-2026-11-27 23:59:10,"51 km NE of Pedro Bay, Alaska",2.7,ml,167.1,112,0
-2026-11-27 23:49:54,"6 km NW of Pinnacles, CA",2.58,md,5.30000019073486,102,0
-2026-11-27 23:41:53,"51 km SW of Gorontalo, Indonesia",4.0,mb,316.637,246,0
-2026-11-27 23:01:33,"19 km SSW of Pinehill, New Mexico",3.3,ml,5.0,168,0
-2026-11-27 22:55:46,"23 km N of Fishhook, Alaska",2.9,ml,15.1,129,0
-2026-11-27 22:27:55,"21 km SSW of Silver Peak, Nevada",3.51,ml,4.0396,190,0
-2026-11-27 21:54:39,"5 km WNW of Laconia, New Hampshire",2.5,ml,9.582,205,0
-2026-11-27 21:47:28,"Izu Islands, Japan region",4.5,mb,10.0,312,0
-2026-11-27 20:55:14,"19 km NNE of Willow, Alaska",3.3,ml,5.6,168,0
-2026-11-27 20:08:46,"24 km SSW of Boca de Yuma, Dominican Republic",3.58,md,74.0,197,0
-2026-11-27 18:53:03,"13 km E of Susitna North, Alaska",2.8,ml,56.2,121,0
-2026-11-27 17:50:13,"33 km WSW of Nanwalek, Alaska",3.0,ml,64.5,138,0
-2026-11-27 16:36:20,"53 km W of Hawaiian Ocean View, Hawaii",2.6,ml,45.74,104,0
-2026-11-27 16:04:45,"20 km SE of Pinnacles, CA",2.78,md,11.8500003814697,119,0
-2026-11-27 14:19:21,"58 km W of Hawaiian Ocean View, Hawaii",2.68,ml,6.45,110,0
-2026-11-27 14:18:33,"115 km N of Charlotte Amalie, U.S. Virgin Islands",3.37,md,27.26,175,0
-2026-11-27 13:40:06,"211 km WSW of Tual, Indonesia",4.3,mb,65.91,284,0
-2026-11-27 13:29:14,"74 km SSW of Nanwalek, Alaska",2.6,ml,49.2,104,0
-2026-11-27 12:48:16,"131 km WNW of Neiafu, Tonga",4.5,mb,271.603,312,0
-2026-11-27 12:19:45,"23 km N of Ridgecrest, CA",2.9,ml,5.99,130,0
-2026-11-27 12:07:32,"73 km NNW of San Antonio, Puerto Rico",3.52,md,9.0,191,0
-2026-11-27 11:02:25,"183 km SSE of Vilyuchinsk, Russia",4.8,mb,35.488,354,0
-2026-11-27 10:03:08,Fiji region,4.1,mb,554.031,259,0
-2026-11-27 07:56:45,"13 km SSW of Guánica, Puerto Rico",3.31,md,7.76,169,0
-2026-11-27 04:44:36,"Off the coast of Aisen, Chile",5.0,mww,10.0,385,0
-2026-11-27 04:17:10,"155 km WNW of Tobelo, Indonesia",4.6,mb,42.538,326,0
-2026-11-27 02:13:21,"89 km SSE of Sola, Vanuatu",5.0,mww,8.982,385,0
-2026-11-27 00:07:00,"107 km SSE of Auki, Solomon Islands",5.1,mb,74.064,400,0
-2026-11-26 23:52:59,"132 km NNW of Nikolski, Alaska",3.8,ml,13.4,222,0
-2026-11-26 23:31:07,"64 km SSE of Kaş, Turkey",4.1,mb,31.156,259,0
-2026-11-26 22:40:25,"55 km NE of Valmy, Nevada",2.9,ml,16.661,129,0
-2026-11-26 22:25:30,"19 km NNW of Goldsmith, Texas",2.7,ml,2.0264,112,0
-2026-11-26 22:21:44,"40 km SE of Cantwell, Alaska",3.1,ml,73.3,148,0
-2026-11-26 22:06:08,"10 km NE of Talmage, CA",2.5,md,6.88000011444092,96,0
-2026-11-26 21:43:20,"61 km SSW of Kaktovik, Alaska",3.3,ml,15.1,168,0
-2026-11-26 21:33:42,"63 km ENE of Punta Cana, Dominican Republic",3.21,md,21.12,159,0
-2026-11-26 20:16:52,"23 km NW of Fishhook, Alaska",2.6,ml,13.6,104,0
-2026-11-26 19:33:08,"Bonin Islands, Japan region",5.1,mww,84.59,400,0
-2026-11-26 18:04:47,"72 km N of Charlotte Amalie, U.S. Virgin Islands",3.88,md,23.0,232,0
-2026-11-26 16:24:15,"13 km E of Shamakhi, Azerbaijan",4.2,mb,10.0,271,0
-2026-11-26 16:18:00,"95 km SSE of Sarangani, Philippines",4.5,mb,173.297,312,0
-2026-11-26 15:26:44,Revilla Gigedo Islands region,5.7,mww,10.0,500,0
-2026-11-26 15:26:02,"59 km N of Isabela, Puerto Rico",3.13,md,20.67,151,0
-2026-11-26 14:35:26,"19 km S of Weston, Colorado",2.5,ml,5.0,96,0
-2026-11-26 14:24:19,"39 km WSW of Chenega, Alaska",2.5,ml,0.0,96,0
-2026-11-26 13:51:50,"11 km N of Many Farms, Arizona",2.6,ml,10.0,104,0
-2026-11-26 13:51:23,"94 km NNE of Ruteng, Indonesia",4.3,mb,10.0,284,0
-2026-11-26 12:24:49,"99 km S of Acajutla, El Salvador",4.4,mb,50.689,298,0
-2026-11-26 12:16:31,"27 km NW of Ocotillo, CA",2.71,ml,9.92,114,0
-2026-11-26 09:24:21,"193 km SE of Perryville, Alaska",3.5,ml,0.9,188,0
-2026-11-26 09:22:45,"265 km WNW of Houma, Tonga",5.2,mb,493.861,416,0
-2026-11-26 09:08:40,"204 km S of Taliwang, Indonesia",5.5,mb,15.139,465,0
-2026-11-26 09:00:41,"225 km S of Taliwang, Indonesia",4.8,mb,10.0,354,0
-2026-11-26 08:50:30,"49 km NW of Toyah, Texas",3.0,ml,6.3562,139,0
-2026-11-26 07:23:22,"27 km NW of Ocotillo, CA",2.82,ml,10.25,124,0
-2026-11-26 07:20:41,"27 km NW of Ocotillo, CA",3.58,mlr,10.63,288,0
-2026-11-26 06:19:59,Carlsberg Ridge,4.4,mb,10.0,298,0
-2026-11-26 06:17:19,western Indian-Antarctic Ridge,4.4,mb,10.0,298,0
-2026-11-26 05:08:25,"3 km SW of Ferndale, CA",2.83,md,16.5200004577637,125,0
-2026-11-26 03:58:39,"19 km S of Intipucá, El Salvador",4.2,mb,84.228,271,0
-2026-11-26 03:30:28,"97 km SW of Puerto Madero, Mexico",4.6,mb,10.0,326,0
-2026-11-26 03:22:48,"22 km SSW of Nanwalek, Alaska",3.0,ml,54.8,138,0
-2026-11-26 02:47:44,"117 km SSW of Nikolski, Alaska",3.7,ml,5.079,211,0
-2026-11-26 02:32:05,"283 km ESE of Attu Station, Alaska",4.3,mb,37.219,284,0
-2026-11-26 02:09:17,"184 km N of Hicks Bay, New Zealand",5.0,mww,10.0,385,0
-2026-11-26 01:48:44,"183 km N of Hicks Bay, New Zealand",5.2,mww,12.687,416,0
-2026-11-26 01:23:45,"222 km E of Levuka, Fiji",4.4,mb,584.486,298,0
-2026-11-26 01:12:27,"80 km ENE of Ouzinkie, Alaska",2.5,ml,20.4,96,0
-2026-11-26 01:12:19,"8 km NNE of Walker, CA",2.98,md,5.17999982833862,137,0
-2026-11-26 00:50:01,"112 km NNE of Vieques, Puerto Rico",3.39,md,10.09,177,0
-2026-11-26 00:37:31,"90 km SE of False Pass, Alaska",3.0,ml,22.891,138,0
-2026-11-25 23:22:09,"104 km SE of King Cove, Alaska",2.7,ml,4.2,112,0
-2026-11-25 23:22:08,"7 km NW of Pinnacles, CA",2.66,md,6.1399998664856,109,0
-2026-11-25 22:45:01,"104 km SSE of Sand Point, Alaska",2.7,ml,5.0,112,0
-2026-11-25 22:13:21,"23 km W of Nanwalek, Alaska",2.7,ml,65.1,112,0
-2026-11-25 21:55:10,"130 km W of Adak, Alaska",2.5,ml,130.1,96,0
-2026-11-25 21:47:40,"50 km N of Hatillo, Puerto Rico",3.12,md,9.76,150,0
-2026-11-25 21:32:33,"190 km N of Hicks Bay, New Zealand",4.8,mb,10.0,354,0
-2026-11-25 20:30:44,"122 km SSW of Atka, Alaska",2.8,ml,14.3,121,0
-2026-11-25 18:59:29,"13 km NW of Port-Vila, Vanuatu",4.7,mb,51.54,341,0
-2026-11-25 18:55:28,"105 km S of Unalaska, Alaska",2.8,ml,30.4,121,0
-2026-11-25 18:54:32,"83 km SW of Nikolski, Alaska",2.9,ml,12.0,129,0
-2026-11-25 18:26:34,"50 km NNW of Charlotte Amalie, U.S. Virgin Islands",2.87,md,24.57,127,0
-2026-11-25 18:22:45,"72 km N of Charlotte Amalie, U.S. Virgin Islands",3.1,md,27.74,148,0
-2026-11-25 18:19:43,"96 km SSW of Unalaska, Alaska",2.9,ml,27.5,129,0
-2026-11-25 18:07:59,"5 km NNW of Itháki, Greece",4.4,mb,49.971,298,0
-2026-11-25 17:58:07,"94 km SSE of Sand Point, Alaska",3.0,ml,13.6,138,0
-2026-11-25 17:20:39,"105 km SE of Nikolski, Alaska",3.9,mb,9.93,234,0
-2026-11-25 16:51:06,"96 km SW of Adak, Alaska",2.5,ml,20.7,96,0
-2026-11-25 16:44:27,"96 km SW of Adak, Alaska",2.6,ml,28.5,104,0
-2026-11-25 16:27:37,"60 km S of Ivanof Bay, Alaska",2.7,ml,24.5,112,0
-2026-11-25 16:23:53,"92 km SW of Adak, Alaska",3.4,ml,35.0,178,0
-2026-11-25 16:20:46,"63 km N of Charlotte Amalie, U.S. Virgin Islands",3.4,md,23.89,178,0
-2026-11-25 15:47:47,"67 km N of Tierras Nuevas Poniente, Puerto Rico",3.18,md,20.34,156,0
-2026-11-25 15:28:46,"91 km ESE of Adak, Alaska",2.6,ml,220.9,104,0
-2026-11-25 14:04:08,"76 km SE of Chignik, Alaska",2.8,ml,20.8,121,0
-2026-11-25 13:39:19,"32 km SE of Malaga, New Mexico",2.9,ml,7.7789,129,0
-2026-11-25 13:16:08,"132 km S of False Pass, Alaska",4.3,mb,36.868,284,0
-2026-11-25 12:42:12,"116 km SW of Nikolski, Alaska",3.1,ml,1.9,148,0
-2026-11-25 12:08:12,"67 km NNE of Luwuk, Indonesia",5.0,mb,106.384,385,0
-2026-11-25 11:31:51,"51 km S of Denali National Park, Alaska",2.5,ml,5.0,96,0
-2026-11-25 11:17:30,"18 km S of Nixon, Texas",2.5,ml,7.7529,96,0
-2026-11-25 10:37:40,"63 km SSE of Atka, Alaska",2.8,ml,20.0,121,0
-2026-11-25 10:18:45,"18 km SSW of Yonakuni, Japan",4.3,mwr,46.912,284,0
-2026-11-25 10:01:08,Revilla Gigedo Islands region,4.2,mb,10.0,271,0
-2026-11-25 09:54:30,"Izu Islands, Japan region",4.2,mb,432.459,271,0
-2026-11-25 09:48:41,"42 km ESE of False Pass, Alaska",3.4,mb,85.155,178,0
-2026-11-25 09:15:10,"22 km NW of Susitna, Alaska",2.6,ml,62.1,104,0
-2026-11-25 08:47:16,"83 km ESE of Hengchun, Taiwan",5.3,mww,10.0,432,0
-2026-11-25 07:41:05,"13 km S of Arroyo, Puerto Rico",2.71,md,14.93,113,0
-2026-11-25 07:40:44,"20 km S of Weston, Colorado",4.1,mwr,5.0,276,0
-2026-11-25 06:34:08,"175 km N of Hicks Bay, New Zealand",5.2,mww,25.327,416,0
-2026-11-25 06:08:36,"76 km SE of Unalaska, Alaska",2.9,ml,20.2,129,0
-2026-11-25 05:56:10,"51 km N of San Juan, Puerto Rico",3.12,md,26.02,150,0
-2026-11-25 05:40:48,"70 km N of San Juan, Puerto Rico",2.91,md,18.26,130,0
-2026-11-25 04:30:32,"178 km ESE of Kimbe, Papua New Guinea",4.7,mb,10.0,340,0
-2026-11-25 04:13:31,"32 km E of Ouzinkie, Alaska",2.6,ml,4.0,104,0
-2026-11-25 04:06:46,"57 km ENE of Whittier, Alaska",2.5,ml,13.9,96,0
-2026-11-25 02:23:40,"21 km SW of San Rafael del Yuma, Dominican Republic",3.76,md,126.0,218,0
-2026-11-25 02:23:36,"98 km NE of Miches, Dominican Republic",3.0,ml,10.0,138,0
-2026-11-25 02:17:09,"47 km W of Karluk, Alaska",3.0,ml,79.4,138,0
-2026-11-25 01:59:37,"62 km W of Tyonek, Alaska",2.6,ml,116.2,104,0
-2026-11-25 01:38:45,Balleny Islands region,5.9,mww,10.0,536,0
-2026-11-25 01:20:13,"87 km SE of Akutan, Alaska",2.8,ml,22.0,121,0
-2026-11-25 01:19:56,"69 km SSW of Shihezi, China",4.3,mb,10.0,284,0
-2026-11-25 00:49:33,"49 km S of Hawaiian Ocean View, Hawaii",2.57,ml,34.43,102,0
-2026-11-24 23:52:18,"240 km SSW of Adak, Alaska",3.5,ml,5.0,188,0
-2026-11-24 23:29:55,"2 km NNW of Cabatuan, Philippines",4.7,mb,35.846,343,0
-2026-11-24 22:58:16,"69 km ESE of Denali National Park, Alaska",2.5,ml,124.7,96,0
-2026-11-24 22:36:30,"64 km W of San Juan, Peru",4.5,mb,10.0,312,0
-2026-11-24 21:36:42,"56 km NW of Dutch Harbor, Alaska",2.8,ml,11.313,121,0
-2026-11-24 21:35:51,"7 km SW of Fox River, Alaska",3.3,ml,39.8,169,0
-2026-11-24 21:25:18,"51 km S of Chiniak, Alaska",2.7,ml,11.0,112,0
-2026-11-24 21:11:41,"209 km SE of Kokopo, Papua New Guinea",5.0,mb,10.0,385,0
-2026-11-24 20:48:49,"19 km S of Nixon, Texas",2.8,ml,5.8176,121,0
-2026-11-24 20:48:43,"15 km W of Nikiski, Alaska",3.3,ml,79.8,168,0
-2026-11-24 20:41:24,"38 km SSE of Boca de Yuma, Dominican Republic",3.39,md,91.28,177,0
-2026-11-24 20:27:57,"49 km SW of Ovalle, Chile",4.6,mb,50.858,326,0
-2026-11-24 19:29:12,"133 km E of Chignik, Alaska",2.7,ml,5.0,112,0
-2026-11-24 19:24:20,"32 km SW of Lake Minchumina, Alaska",2.5,ml,28.2,96,0
-2026-11-24 18:47:26,"12 km S of Changning, China",4.3,mb,10.0,284,0
-2026-11-24 18:28:39,"10 km WSW of Point MacKenzie, Alaska",2.9,ml,44.2,130,0
-2026-11-24 18:08:37,"42 km W of Nanwalek, Alaska",2.6,ml,75.6,104,0
-2026-11-24 17:42:22,"88 km SSE of Sand Point, Alaska",2.8,ml,0.6,121,0
-2026-11-24 17:19:11,"128 km WSW of Adak, Alaska",2.5,ml,29.4,96,0
-2026-11-24 16:41:01,"15 km SW of Kobayashi, Japan",4.4,mb,136.304,298,0
-2026-11-24 16:37:31,"10 km WSW of Point MacKenzie, Alaska",4.2,ml,44.6,637,0
-2026-11-24 16:26:20,"27 km SW of Laupāhoehoe, Hawaii",2.54,ml,27.24,99,0
-2026-11-24 15:55:22,"14 km SSE of Kónitsa, Greece",4.2,mb,10.0,271,0
-2026-11-24 15:39:43,"18 km ESE of Güvercinlik, Turkey",4.7,mb,10.0,340,0
-2026-11-24 15:36:51,"92 km SW of Nikolski, Alaska",3.3,ml,17.55,168,0
-2026-11-24 14:41:30,"171 km SSE of Atka, Alaska",3.3,ml,10.0,168,0
-2026-11-24 14:11:54,"72 km N of Charlotte Amalie, U.S. Virgin Islands",3.73,md,25.0,214,0
-2026-11-24 13:53:26,"88 km SW of Nikolski, Alaska",3.0,ml,13.1,138,0
-2026-11-24 13:49:05,south of the Fiji Islands,4.2,mb,518.612,271,0
-2026-11-24 13:38:44,"65 km SSE of Adak, Alaska",2.8,ml,24.7,121,0
-2026-11-24 13:38:36,"89 km SW of Adak, Alaska",2.9,ml,32.7,129,0
-2026-11-24 13:22:38,"71 km W of Vallenar, Chile",4.8,mwr,33.412,354,0
-2026-11-24 12:57:46,"68 km SE of Adak, Alaska",2.6,ml,31.4,104,0
-2026-11-24 12:38:50,"Rat Islands, Aleutian Islands, Alaska",2.7,ml,46.4,112,0
-2026-11-24 12:22:59,"26 km WSW of Anchorage, Alaska",2.5,ml,52.0,96,0
-2026-11-24 11:57:28,"59 km SSW of Nikolski, Alaska",2.7,ml,30.6,112,0
-2026-11-24 11:55:13,"24 km WNW of Piti Village, Guam",5.0,mb,107.571,385,0
-2026-11-24 11:53:45,"55 km SSW of Sand Point, Alaska",2.7,ml,29.5,112,0
-2026-11-24 11:51:44,"93 km WSW of Puerto Madero, Mexico",5.2,mb,35.0,416,0
-2026-11-24 11:15:07,"17 km S of Nixon, Texas",3.0,ml,7.2983,138,0
-2026-11-24 11:06:14,Mauritius - Reunion region,6.4,mww,10.0,630,0
-2026-11-24 10:55:36,"88 km SSE of Sand Point, Alaska",3.4,ml,1.0,178,0
-2026-11-24 10:33:08,"84 km SW of Nikolski, Alaska",2.6,ml,11.7,104,0
-2026-11-24 10:29:48,"33 km NNE of Stevens Village, Alaska",3.1,ml,11.5,148,0
-2026-11-24 10:24:01,"51 km W of Nikolski, Alaska",2.5,ml,4.3,96,0
-2026-11-24 09:35:14,"16 km S of Nixon, Texas",2.5,ml,6.1519,96,0
-2026-11-24 09:09:45,"16 km S of Nixon, Texas",2.7,ml,6.7194,112,0
-2026-11-24 08:57:07,"17 km E of Clam Gulch, Alaska",3.4,ml,58.3,178,0
-2026-11-24 08:51:26,"113 km SSE of Ugashik, Alaska",2.6,ml,31.2,104,0
-2026-11-24 08:49:59,"75 km SSE of King Cove, Alaska",2.7,ml,12.9,112,0
-2026-11-24 08:27:24,"84 km SW of Nikolski, Alaska",2.8,ml,14.0,121,0
-2026-11-24 08:14:30,"9 km SE of Portage Creek, Alaska",2.5,ml,1.1,96,0
-2026-11-24 07:44:14,"74 km SE of False Pass, Alaska",2.8,ml,28.0,121,0
-2026-11-24 07:43:33,"48 km SSW of Adak, Alaska",3.7,ml,10.0,211,0
-2026-11-24 07:30:06,"87 km SW of Nikolski, Alaska",2.9,ml,16.9,129,0
-2026-11-24 07:20:38,"86 km SW of Nikolski, Alaska",2.9,ml,13.3,129,0
-2026-11-24 06:24:08,"17 km S of Nixon, Texas",2.7,ml,6.1589,112,0
-2026-11-24 06:06:16,"97 km SSE of Nikolski, Alaska",2.9,ml,23.1,129,0
-2026-11-24 06:04:15,"104 km SE of Akutan, Alaska",2.7,ml,24.1,112,0
-2026-11-24 05:58:51,"51 km ESE of Chignik, Alaska",2.5,ml,37.3,96,0
-2026-11-24 05:45:58,"5 km S of Guánica, Puerto Rico",2.57,md,9.01,102,0
-2026-11-24 05:31:21,"44 km SSE of Nelchina, Alaska",2.5,ml,19.3,96,0
-2026-11-24 04:58:00,"51 km NW of Beluga, Alaska",2.5,ml,2.4,96,0
-2026-11-24 04:54:14,"52 km SSE of Port Graham, Alaska",2.8,ml,33.7,121,0
-2026-11-24 04:51:40,"57 km W of Petrolia, CA",3.37,ml,22.1900005340576,175,0
-2026-11-24 04:45:37,"89 km W of Salamatof, Alaska",2.5,ml,201.0,96,0
-2026-11-24 04:38:34,"135 km SE of Unalaska, Alaska",2.8,ml,7.2,121,0
-2026-11-24 04:28:26,"63 km E of Chignik, Alaska",3.0,ml,54.7,138,0
-2026-11-24 04:26:30,"70 km SSW of Nikolski, Alaska",2.5,ml,35.0,96,0
-2026-11-24 04:23:02,"63 km SSW of Nikolski, Alaska",2.6,ml,24.8,104,0
-2026-11-24 04:15:12,"22 km N of Hatillo, Puerto Rico",3.4,md,81.06,178,0
-2026-11-24 04:08:57,"71 km N of Tierras Nuevas Poniente, Puerto Rico",2.81,md,29.43,121,0
-2026-11-24 03:48:01,"41 km W of Salamatof, Alaska",2.6,ml,87.6,104,0
-2026-11-24 03:13:20,"119 km WNW of Nikolski, Alaska",3.0,ml,189.714,138,0
-2026-11-24 03:12:24,"153 km N of Likisá, Timor Leste",4.4,mb,514.284,298,0
-2026-11-24 02:54:59,"7 km NW of Pinnacles, CA",2.99,md,7.17999982833862,138,0
-2026-11-24 02:48:25,"126 km E of Chignik, Alaska",2.7,ml,54.2,112,0
-2026-11-24 02:37:01,"2 km WNW of Pāhala, Hawaii",3.27,ml,30.83,165,0
-2026-11-24 02:16:25,"27 km S of Surab, Pakistan",4.3,mb,10.0,284,0
-2026-11-24 02:09:45,"99 km S of Sand Point, Alaska",2.7,ml,16.4,112,0
-2026-11-24 02:04:15,"81 km S of Adak, Alaska",2.7,ml,2.7,112,0
-2026-11-24 02:02:09,"109 km E of Chignik, Alaska",2.6,ml,1.9,104,0
-2026-11-24 02:00:56,"104 km NNE of Cruz Bay, U.S. Virgin Islands",3.26,md,13.51,164,0
-2026-11-24 01:55:57,"9 km NNW of La Tronosa, Panama",4.5,mb,15.655,312,0
-2026-11-24 01:32:42,"67 km WNW of Mangan, India",5.3,mb,10.0,455,0
-2026-11-24 01:20:16,"55 km SSE of Atka, Alaska",2.7,ml,10.0,112,0
-2026-11-24 00:38:43,"4 km W of Fuig, Puerto Rico",2.81,md,11.79,121,0
-2026-11-24 00:09:57,"4 km SSE of Hoback, Wyoming",3.9,mwr,10.484,316,0
-2026-11-23 23:02:25,"13 km SSW of Kapaau, Hawaii",2.55,ml,27.8,100,0
-2026-11-23 22:47:54,"109 km NNE of Arctic Village, Alaska",3.2,ml,1.2,158,0
-2026-11-23 21:25:33,"130 km SSW of Merizo Village, Guam",4.6,mb,35.0,326,0
-2026-11-23 20:56:29,"33 km ENE of Nelson Lagoon, Alaska",3.7,ml,188.6,211,0
-2026-11-23 20:34:51,"63 km SSW of Nikolski, Alaska",4.4,ml,0.0,298,0
-2026-11-23 19:14:47,"25 km SW of Ackerly, Texas",2.8,ml,7.0557,121,0
-2026-11-23 18:54:57,"49 km NW of Ninilchik, Alaska",2.6,ml,93.4,104,0
-2026-11-23 17:56:22,"27 km S of Denali National Park, Alaska",2.9,ml,0.2,129,0
-2026-11-23 17:38:59,"286 km NW of Houma, Tonga",4.2,mb,415.045,271,0
-2026-11-23 15:55:43,"240 km SW of Tual, Indonesia",4.4,mb,35.0,298,0
-2026-11-23 15:10:57,South Sandwich Islands region,4.7,mb,103.295,340,0
-2026-11-23 12:42:06,"53 km SSE of Kokhanok, Alaska",2.6,ml,134.5,104,0
-2026-11-23 12:41:02,"185 km SE of Attu Station, Alaska",3.6,ml,35.0,199,0
-2026-11-23 12:39:53,"99 km SSW of Sand Point, Alaska",3.3,ml,10.346,168,0
-2026-11-23 12:32:02,"20 km NNW of Midland, Texas",2.6,ml,8.8135,104,0
-2026-11-23 11:57:48,"14 km SW of Newport Beach, CA",3.43,ml,13.1,352,0
-2026-11-23 11:50:13,"52 km ENE of Shaktoolik, Alaska",3.3,ml,13.0,168,0
-2026-11-23 11:47:20,"2 km SSE of Lima, Montana",2.64,ml,9.06,107,0
-2026-11-23 11:24:31,"209 km SSE of Tobi Village, Palau",4.8,mb,10.0,354,0
-2026-11-23 10:39:26,"30 km SW of Finschhafen, Papua New Guinea",4.6,mb,56.968,326,0
-2026-11-23 10:39:20,"52 km SW of Tyrma, Russia",4.7,mb,14.86,340,0
-2026-11-23 10:01:06,"9 km NW of Pinnacles, CA",2.91,md,7.30000019073486,131,0
-2026-11-23 09:35:10,Vanuatu region,4.5,mb,651.657,312,0
-2026-11-23 09:26:04,"58 km WNW of Akhiok, Alaska",2.6,ml,15.5,104,0
-2026-11-23 09:15:19,"60 km WNW of Akhiok, Alaska",2.6,ml,15.5,104,0
-2026-11-23 09:11:26,Fiji region,4.3,mb,391.093,284,0
-2026-11-23 09:06:18,"7 km SSW of Elmendorf Air Force Base, Alaska",2.7,ml,14.8,114,0
-2026-11-23 08:17:45,"65 km ENE of Ouzinkie, Alaska",3.1,ml,26.7,148,0
-2026-11-23 08:10:04,"34 km NW of Kuqa, China",4.2,mb,10.0,271,0
-2026-11-23 08:01:26,west of Macquarie Island,5.5,mww,10.0,465,0
-2026-11-23 07:56:18,"1 km SE of Lima, Montana",2.9,ml,10.0,130,0
-2026-11-23 07:36:21,"181 km NE of Lospalos, Timor Leste",5.4,mww,119.267,449,0
-2026-11-23 07:20:56,"93 km SE of Chignik, Alaska",2.7,ml,0.1,112,0
-2026-11-23 06:47:36,"Kepulauan Babar, Indonesia",4.5,mb,117.725,312,0
-2026-11-23 06:47:17,"0 km S of Isola, Mississippi",3.4,md,13.17,199,0
-2026-11-23 06:32:26,"96 km WSW of Karluk, Alaska",2.7,ml,54.9,112,0
-2026-11-23 06:28:32,"109 km E of Bitung, Indonesia",4.7,mb,69.131,340,0
-2026-11-23 05:22:28,"158 km SE of Severo-Kuril’sk, Russia",4.6,mb,18.644,326,0
-2026-11-23 05:17:41,"6 km W of Hermosa Beach, CA",3.2,ml,13.12,498,0
-2026-11-23 05:15:43,"218 km ENE of Lospalos, Timor Leste",4.3,mb,116.42,284,0
-2026-11-23 04:18:19,"159 km ESE of Kokopo, Papua New Guinea",5.0,mb,98.944,385,0
-2026-11-23 03:32:00,"48 km NE of Chase, Alaska",2.7,ml,69.3,112,0
-2026-11-23 03:07:52,Vanuatu region,4.9,mb,595.973,369,0
-2026-11-23 03:03:18,"3 km S of Guadalupe Victoria, B.C., MX",2.5,ml,11.74,96,0
-2026-11-23 02:40:58,Vanuatu region,6.5,mww,598.0,650,1
-2026-11-23 02:25:44,"15 km NW of Pinnacles, CA",2.51,md,11.3500003814697,97,0
-2026-11-23 02:14:59,"39 km NW of Kuqa, China",4.9,mb,10.0,369,0
-2026-11-23 00:15:38,"69 km SE of Pope-Vannoy Landing, Alaska",2.6,ml,96.0,104,0
-2026-11-23 00:08:00,"221 km NE of Bitung, Indonesia",4.7,mb,50.25,340,0
-2026-11-22 23:50:44,"226 km NW of Tobelo, Indonesia",4.7,mb,40.004,340,0
-2026-11-22 23:42:49,"33 km WSW of Pánormos, Greece",4.2,mb,14.644,271,0
-2026-11-22 23:30:56,"9 km NW of Pinnacles, CA",2.8,md,5.98000001907349,121,0
-2026-11-22 23:24:16,"85 km W of Akhiok, Alaska",2.7,ml,26.9,112,0
-2026-11-22 21:58:15,"170 km WNW of Port-Olry, Vanuatu",4.9,mb,10.0,369,0
-2026-11-22 21:47:32,"54 km NNE of Calama, Chile",4.5,mb,123.268,312,0
-2026-11-22 21:35:31,"9 km N of Carhuamayo, Peru",5.4,mb,117.396,456,0
-2026-11-22 21:26:23,"55 km S of Whites City, New Mexico",2.5,ml,8.0481,96,0
-2026-11-22 21:21:57,"71 km S of Ivanof Bay, Alaska",2.5,ml,12.0,96,0
-2026-11-22 20:59:41,south of the Fiji Islands,4.5,mb,381.828,312,0
-2026-11-22 20:54:52,"25 km WSW of Isangel, Vanuatu",4.7,mb,115.367,340,0
-2026-11-22 19:53:29,"26 km WNW of Yachats, Oregon",2.73,ml,24.88,115,0
-2026-11-22 19:50:28,"55 km W of Petrolia, CA",2.98,ml,20.2000007629395,137,0
-2026-11-22 18:03:24,south of the Fiji Islands,4.6,mb,533.96,326,0
-2026-11-22 17:46:11,"6 km NW of Tsunagi, Japan",4.4,mb,10.0,298,0
-2026-11-22 16:50:33,"168 km NNE of Yakutat, Alaska",2.8,ml,10.0,121,0
-2026-11-22 16:11:00,"32 km NE of Igiugig, Alaska",2.6,ml,0.5,104,0
-2026-11-22 16:00:29,"54 km NW of Toyah, Texas",2.8,ml,7.0227,121,0
-2026-11-22 15:25:21,"52 km W of Happy Valley, Alaska",3.6,ml,101.2,199,0
-2026-11-22 15:05:46,"55 km S of Kūh Sefīd, Iran",4.6,mb,10.0,326,0
-2026-11-22 15:04:19,"11 km WSW of Dyersburg, Tennessee",3.09,md,6.7,176,0
-2026-11-22 12:06:47,"82 km N of Culebra, Puerto Rico",3.07,md,16.6,145,0
-2026-11-22 10:46:07,south of the Fiji Islands,4.9,mb,82.906,369,0
-2026-11-22 09:18:17,"153 km S of Cordova, Alaska",2.9,ml,35.9,129,0
-2026-11-22 09:08:28,"45 km SE of Ürümqi, China",5.1,mb,10.0,400,0
-2026-11-22 07:54:40,"224 km NE of Bitung, Indonesia",5.4,mb,43.705,449,0
-2026-11-22 07:21:25,"151 km S of Cordova, Alaska",3.2,ml,38.2,158,0
-2026-11-22 07:12:49,"57 km ESE of Dabajuro, Venezuela",4.4,mb,10.0,298,0
-2026-11-22 07:06:58,"246 km ESE of Sarangani, Philippines",4.9,mb,5.573,369,0
-2026-11-22 05:51:58,"15 km NNE of Carhuamayo, Peru",5.0,mww,108.134,390,0
-2026-11-22 05:41:09,"32 km SSE of Hope, New Mexico",2.8,ml,8.687,121,0
-2026-11-22 05:19:03,"15 km SE of Soldotna, Alaska",2.7,ml,50.9,112,0
-2026-11-22 05:09:56,"57 km N of Pucallpa, Peru",4.3,mb,150.169,284,0
-2026-11-22 04:33:59,"89 km WNW of Aleneva, Alaska",2.5,ml,97.0,96,0
-2026-11-22 03:54:13,"196 km WSW of Adak, Alaska",3.6,ml,16.3,199,0
-2026-11-22 03:16:54,"112 km ESE of Akutan, Alaska",3.0,ml,14.0,138,0
-2026-11-22 02:58:26,"49 km ESE of Atka, Alaska",2.8,ml,3.9,121,0
-2026-11-22 00:20:10,"73 km WNW of Aleneva, Alaska",3.0,ml,76.7,138,0
-2026-11-21 23:16:05,"60 km WNW of Abepura, Indonesia",4.6,mb,31.078,326,0
-2026-11-21 23:09:46,south of the Fiji Islands,4.3,mb,542.33,284,0
-2026-11-21 21:58:53,"1 km ENE of Amaroni, Italy",4.1,mb,41.397,259,0
-2026-11-21 21:46:31,"11 km WNW of Calipatria, CA",2.64,ml,3.33,107,0
-2026-11-21 21:25:54,"26 km WSW of Qarah Ẕīā’ od Dīn, Iran",4.5,mb,10.0,312,0
-2026-11-21 20:21:38,"11 km NW of Pinnacles, CA",2.89,md,6.48999977111816,129,0
-2026-11-21 19:52:26,"21 km SSE of Solok, Indonesia",4.2,mb,147.806,271,0
-2026-11-21 19:44:34,"193 km WSW of Adak, Alaska",4.0,ml,16.8,246,0
-2026-11-21 19:03:03,"84 km WNW of El Aguilar, Argentina",4.9,mb,203.882,369,0
-2026-11-21 17:41:02,"15 km WSW of Ollagüe, Chile",4.3,mb,124.788,284,0
-2026-11-21 17:30:44,"68 km SSE of Tateyama, Japan",4.6,mb,65.465,326,0
-2026-11-21 17:14:21,"0 km SSW of La Colorada, Panama",4.5,mb,10.0,312,0
-2026-11-21 16:53:25,"149 km S of Cordova, Alaska",2.6,ml,21.9,104,0
-2026-11-21 16:17:19,"288 km WSW of Adak, Alaska",3.6,ml,25.1,199,0
-2026-11-21 16:04:39,"44 km S of Calama, Chile",4.0,mb,101.751,246,0
-2026-11-21 15:56:07,"237 km NNE of Lospalos, Timor Leste",4.1,mb,339.404,259,0
-2026-11-21 15:53:49,"1 km SW of Pāhala, Hawaii",2.87,ml,-0.189999997615814,127,0
-2026-11-21 15:53:44,"0 km NNE of Pāhala, Hawaii",2.92,ml,32.84,131,0
-2026-11-21 15:00:13,"18 km ESE of La Romana, Dominican Republic",4.6,md,104.0,328,0
-2026-11-21 14:09:32,"9 km SE of San Pedro, CA",3.31,ml,11.59,336,0
-2026-11-21 13:26:03,"200 km S of Akhiok, Alaska",4.2,ml,5.0,271,0
-2026-11-21 12:41:20,"6 km NNW of Delta, B.C., MX",2.5,ml,11.39,97,0
-2026-11-21 10:45:33,"238 km SW of Yanglong, China",5.9,mb,10.0,650,0
-2026-11-21 10:10:31,"36 km SSE of Jurm, Afghanistan",4.4,mb,154.104,298,0
-2026-11-21 10:09:05,"112 km SSE of Tateyama, Japan",5.2,mb,10.0,416,0
-2026-11-21 09:42:09,"105 km NE of Lospalos, Timor Leste",6.8,mww,132.055,726,0
-2026-11-21 09:04:28,"10 km NW of Pinnacles, CA",2.67,md,9.67000007629395,110,0
-2026-11-21 08:53:33,"48 km NE of Christiansted, U.S. Virgin Islands",3.22,md,8.89,160,0
-2026-11-21 07:48:46,"66 km S of Ugashik, Alaska",3.0,ml,107.3,138,0
-2026-11-21 07:20:44,"65 km NNW of Port-Vila, Vanuatu",4.9,mb,43.228,369,0
-2026-11-21 07:13:12,"0 km WSW of Lea Hill, Washington",3.41,ml,56.78,489,0
-2026-11-21 06:51:20,"17 km S of Iztapa, Guatemala",4.1,mb,58.499,259,0
-2026-11-21 06:23:13,"8 km W of Orocovis, Puerto Rico",2.7,md,88.68,112,0
-2026-11-21 06:09:36,"36 km N of Dawson City, Canada",2.8,ml,7.374,121,0
-2026-11-21 05:36:48,"31 km WSW of Petrolia, CA",2.64,md,1.24000000953674,107,0
-2026-11-21 05:30:19,"74 km SSE of Ugashik, Alaska",2.9,ml,81.6,129,0
-2026-11-21 05:12:04,"0 km NE of Carhuamayo, Peru",5.0,mb,110.928,389,0
-2026-11-21 04:29:14,"28 km NNE of Chenega, Alaska",4.1,ml,3.6,264,1
-2026-11-21 02:34:07,"47 km NW of Ninilchik, Alaska",3.5,ml,93.5,189,0
-2026-11-21 02:24:37,Reykjanes Ridge,4.9,mb,10.0,369,0
-2026-11-21 01:26:19,Reykjanes Ridge,4.9,mb,10.0,369,0
-2026-11-21 01:24:09,"38 km NE of Calama, Chile",4.7,mwr,120.01,340,0
-2026-11-21 00:38:35,"10 km E of Cholame, CA",2.84,md,3.10999989509583,124,0
-2026-11-21 00:32:48,"41 km SE of Petropavlovsk-Kamchatsky, Russia",4.4,mb,88.946,298,0
-2026-11-21 00:21:27,"3 km ENE of Nanawale Estates, Hawaii",2.51,md,76.0500030517578,97,0
-2026-11-21 00:10:03,"41 km ENE of Maneadero, B.C., MX",2.7,ml,11.46,112,0
-2026-11-21 00:09:21,"7 km ENE of Carhuamayo, Peru",6.7,mww,125.0,775,1
-2026-11-21 00:07:15,"30 km WSW of Denali Park, Alaska",2.8,ml,119.8,121,0
-2026-11-20 23:37:33,"115 km W of Illapel, Chile",4.4,mwr,10.0,298,0
-2026-11-20 22:34:39,"113 km ESE of Pangai, Tonga",4.9,mb,10.0,369,0
-2026-11-20 22:32:13,"65 km W of Ollagüe, Chile",4.2,mwr,114.345,271,0
-2026-11-20 22:31:20,Reykjanes Ridge,4.4,mb,10.0,298,0
-2026-11-20 22:30:46,Reykjanes Ridge,4.4,mb,10.0,298,0
-2026-11-20 20:29:51,Reykjanes Ridge,4.4,mb,10.0,298,0
-2026-11-20 19:07:26,"159 km SSW of Akhiok, Alaska",2.8,ml,47.9,121,0
-2026-11-20 19:04:54,"192 km SW of Bluff, New Zealand",4.2,mb,10.0,271,0
-2026-11-20 18:45:11,"59 km SSW of Cantwell, Alaska",3.5,ml,81.6,188,0
-2026-11-20 17:53:15,"32 km NE of Port-Olry, Vanuatu",5.1,mb,94.53,400,0
-2026-11-20 16:52:47,"91 km N of Charlotte Amalie, U.S. Virgin Islands",3.42,md,13.44,180,0
-2026-11-20 16:41:13,"109 km NNE of Lospalos, Timor Leste",4.4,mb,143.686,298,0
-2026-11-20 15:11:52,"39 km SE of Denali National Park, Alaska",2.7,ml,5.0,112,0
-2026-11-20 15:07:18,"5 km NW of Pinnacles, CA",2.68,md,6.73000001907349,114,0
-2026-11-20 14:16:15,"94 km W of Illapel, Chile",4.7,mb,10.0,340,0
-2026-11-20 14:02:14,"202 km S of Akhiok, Alaska",3.0,ml,5.0,138,0
-2026-11-20 13:57:37,"18 km ENE of Tilden, Texas",2.9,ml,6.7691,129,0
-2026-11-20 13:09:04,"15 km SSW of Balangonan, Philippines",5.1,mb,73.392,402,0
-2026-11-20 11:25:35,"1 km NW of Commerce, CA",3.94,mw,15.45,639,1
-2026-11-20 11:12:31,"16 km SSW of Volcano, Hawaii",2.77,ml,30.18,118,0
-2026-11-20 11:01:12,"76 km E of Adak, Alaska",3.8,mb,66.248,222,0
-2026-11-20 10:57:55,"70 km SSE of Kokhanok, Alaska",2.9,ml,128.7,129,0
-2026-11-20 10:52:55,Fiji region,4.4,mb,622.356,298,0
-2026-11-20 10:49:42,"6 km NW of Pinnacles, CA",2.52,md,4.59000015258789,99,0
-2026-11-20 10:48:44,southeast of the Loyalty Islands,4.7,mb,10.0,340,0
-2026-11-20 10:30:01,southeast of the Loyalty Islands,5.0,mww,10.0,385,0
-2026-11-20 10:16:14,"40 km SSE of Koróni, Greece",4.6,mb,41.976,326,0
-2026-11-20 08:48:06,"12 km NNW of Nikiski, Alaska",3.4,ml,75.7,178,0
-2026-11-20 08:44:11,Carlsberg Ridge,5.4,mww,10.0,449,0
-2026-11-20 08:42:54,Carlsberg Ridge,4.7,mb,10.0,340,0
-2026-11-20 08:36:07,"25 km NE of Beluga, Alaska",2.8,ml,49.8,121,0
-2026-11-20 08:36:04,"10 km NW of Pinnacles, CA",2.71,md,3.07999992370605,114,0
-2026-11-20 08:35:27,"10 km NW of Pinnacles, CA",3.06,ml,6.6399998664856,145,0
-2026-11-20 08:25:28,"8 km NW of Pinnacles, CA",2.59,md,6.13000011444092,103,0
-2026-11-20 08:14:45,"6 km NW of Pinnacles, CA",2.55,md,6.40000009536743,100,0
-2026-11-20 07:58:37,"6 km NW of Pinnacles, CA",2.54,md,4.96999979019165,99,0
-2026-11-20 07:57:06,"7 km NW of Pinnacles, CA",2.6,md,5.1100001335144,104,0
-2026-11-20 07:53:31,"128 km SSE of Sand Point, Alaska",3.2,ml,26.2,158,0
-2026-11-20 07:46:27,"9 km NW of Pinnacles, CA",2.55,md,6.84999990463257,101,0
-2026-11-20 07:21:11,"5 km NW of Pinnacles, CA",2.68,md,5.09000015258789,111,0
-2026-11-20 07:19:46,"9 km NW of Pinnacles, CA",2.64,md,5.21999979019165,107,0
-2026-11-20 07:14:25,"6 km NW of Pinnacles, CA",3.38,ml,7.0,187,0
-2026-11-20 06:57:14,"8 km NW of Pinnacles, CA",2.53,md,5.92000007629395,99,0
-2026-11-20 06:52:33,"10 km NNW of Pinnacles, CA",2.96,ml,6.07999992370605,144,0
-2026-11-20 06:49:16,"10 km NW of Pinnacles, CA",4.98,mw,6.44,1002,1
-2026-11-20 06:12:44,"53 km W of Happy Valley, Alaska",3.0,ml,94.9,138,0
-2026-11-20 06:12:10,"10 km NW of Pinnacles, CA",3.31,ml,6.42999982833862,180,0
-2026-11-20 05:53:23,"9 km NW of Pinnacles, CA",3.11,ml,7.21000003814697,151,0
-2026-11-20 05:29:53,"46 km NNE of Pa‘auilo, Hawaii",2.51,ml,-0.44,98,0
-2026-11-20 05:20:10,"41 km NW of San Antonio, Puerto Rico",2.82,md,11.58,122,0
-2026-11-20 05:17:45,"54 km W of Madang, Papua New Guinea",4.9,mb,97.583,370,0
-2026-11-20 04:37:19,"42 km WNW of Nanwalek, Alaska",2.6,ml,77.9,104,0
-2026-11-20 02:57:18,"24 km ESE of Calingasta, Argentina",4.8,mb,113.86,356,0
-2026-11-20 01:20:07,"293 km S of Ōyama, Japan",4.2,mb,312.575,271,0
-2026-11-20 00:49:14,southeast of the Loyalty Islands,5.6,mww,10.0,482,0
-2026-11-19 23:44:10,"25 km WSW of Skwentna, Alaska",2.5,ml,107.3,96,0
-2026-11-19 23:39:31,"62 km E of Port Alsworth, Alaska",2.5,ml,153.2,96,0
-2026-11-19 22:48:22,"70 km S of Old Harbor, Alaska",2.5,ml,6.2,96,0
-2026-11-19 22:34:06,"99 km SSW of Kaktovik, Alaska",3.0,ml,5.0,138,0
-2026-11-19 22:30:29,"33 km NE of Diomede, Alaska",2.6,ml,12.9,104,0
-2026-11-19 21:49:33,"236 km W of Tual, Indonesia",4.5,mb,124.788,312,0
-2026-11-19 20:49:27,"42 km WSW of Olancha, CA",2.52,ml,6.01,98,0
-2026-11-19 20:23:56,"69 km E of Port Alsworth, Alaska",3.0,ml,135.0,138,0
-2026-11-19 20:07:49,South Georgia Island region,5.3,mb,10.0,432,0
-2026-11-19 20:07:09,central East Pacific Rise,5.0,mb,10.0,385,0
-2026-11-19 18:41:19,"13 km WNW of Xichang, China",4.9,mb,10.0,369,0
-2026-11-19 18:29:38,"122 km NNE of Punta Cana, Dominican Republic",3.29,md,83.49,167,0
-2026-11-19 18:19:01,"108 km NNE of Punta Cana, Dominican Republic",3.44,md,42.33,182,0
-2026-11-19 18:09:46,"99 km WSW of Illapel, Chile",5.1,mww,10.0,400,0
-2026-11-19 15:38:20,"170 km NW of Panguna, Papua New Guinea",4.3,mb,113.181,284,0
-2026-11-19 15:16:49,"56 km NNW of Petersville, Alaska",2.6,ml,111.7,104,0
-2026-11-19 13:58:21,"19 km SW of Toms Place, CA",2.98,md,3.15000009536743,137,0
-2026-11-19 13:54:20,"128 km SSE of Perryville, Alaska",2.8,ml,29.4,121,0
-2026-11-19 13:44:35,"27 km ESE of Chiniak, Alaska",2.6,ml,15.4,104,0
-2026-11-19 13:09:23,"24 km SW of Ackerly, Texas",3.2,ml,8.1787,158,0
-2026-11-19 13:06:28,"53 km ESE of Cruz Bay, U.S. Virgin Islands",3.04,md,16.84,142,0
-2026-11-19 13:05:22,"65 km SSW of Atka, Alaska",4.9,mb,46.052,369,0
-2026-11-19 13:04:52,"26 km WSW of Cantwell, Alaska",3.3,ml,86.3,168,0
-2026-11-19 13:04:33,South Sandwich Islands region,4.7,mb,35.0,340,0
-2026-11-19 12:30:46,"41 km NW of Ninilchik, Alaska",2.6,ml,89.1,104,0
-2026-11-19 12:24:26,"19 km SW of Toms Place, CA",2.75,ml,3.14000010490417,116,0
-2026-11-19 12:07:46,"32 km SE of Ikungi, Tanzania",4.4,mb,10.0,298,0
-2026-11-19 10:53:07,"31 km WSW of Rabaul, Papua New Guinea",5.0,mb,194.803,385,0
-2026-11-19 10:36:54,Fiji region,4.3,mb,445.053,284,0
-2026-11-19 10:03:48,"28 km SE of Ikungi, Tanzania",4.5,mb,10.0,312,0
-2026-11-19 09:12:56,"35 km WSW of Venetie, Alaska",2.5,ml,3.0,96,0
-2026-11-19 09:08:13,"92 km W of San Juan, Peru",4.7,mb,10.0,340,0
-2026-11-19 09:06:34,"48 km N of Charlotte Amalie, U.S. Virgin Islands",4.25,md,47.0,294,0
-2026-11-19 08:35:25,Scotia Sea,4.2,mb,10.0,271,0
-2026-11-19 07:53:31,"129 km S of McCarthy, Alaska",2.5,ml,1.5,96,0
-2026-11-19 07:34:42,"50 km SSE of Denali National Park, Alaska",2.5,ml,1.5,96,0
-2026-11-19 07:05:58,"74 km SSE of Ugashik, Alaska",2.6,ml,2.5,104,0
-2026-11-19 06:49:24,"67 km S of Ugashik, Alaska",3.7,ml,0.0,211,0
-2026-11-19 06:40:11,"42 km N of Kernville, CA",3.51,ml,4.86,193,0
-2026-11-19 06:10:26,"21 km SSE of Ikungi, Tanzania",4.3,mb,10.0,284,0
-2026-11-19 06:02:46,"7 km SSW of Primo Tapia, B.C., MX",2.67,ml,15.8,110,0
-2026-11-19 05:49:26,"23 km SSE of Guayaquil, Ecuador",4.8,mww,69.493,361,0
-2026-11-19 05:12:55,"90 km SSW of Nikolski, Alaska",3.2,ml,17.4,158,0
-2026-11-19 04:22:10,"25 km S of Port Graham, Alaska",3.1,ml,50.2,148,0
-2026-11-19 02:11:23,"36 km NNE of Kilimatinde, Tanzania",4.9,mb,10.0,370,0
-2026-11-19 01:52:34,"60 km S of Sand Point, Alaska",3.4,ml,7.5,178,0
-2026-11-19 01:34:48,"130 km W of Teluk Dalam, Indonesia",5.2,mww,10.0,416,0
-2026-11-19 01:29:33,"40 km NNE of Kilimatinde, Tanzania",4.8,mww,10.0,355,0
-2026-11-19 01:09:10,"31 km S of Denali National Park, Alaska",2.5,ml,5.0,96,0
-2026-11-19 00:05:21,"15 km NNE of Milford, Utah",2.78,ml,3.46,119,0
-2026-11-18 23:44:31,"31 km SE of Esperanza, Puerto Rico",2.55,md,20.49,100,0
-2026-11-18 23:39:21,"18 km ENE of Borrego Springs, CA",3.36,ml,11.79,189,0
-2026-11-18 22:06:52,"11 km SSW of Santa Gertrudis Miramar, Mexico",4.8,mb,35.0,354,0
-2026-11-18 21:28:47,"169 km S of Attu Station, Alaska",5.2,mww,10.0,416,0
-2026-11-18 20:38:39,"134 km SW of Lorengau, Papua New Guinea",4.7,mb,16.856,340,0
-2026-11-18 20:30:54,"12 km SSE of Jimalalud, Philippines",4.4,mb,10.0,298,0
-2026-11-18 19:21:15,Pacific-Antarctic Ridge,5.2,mb,10.0,416,0
-2026-11-18 19:14:23,Pacific-Antarctic Ridge,6.0,mww,10.0,554,0
-2026-11-18 18:46:53,"20 km SSW of Ollagüe, Chile",4.5,mb,129.419,312,0
-2026-11-18 18:08:01,"46 km SE of Ikungi, Tanzania",4.8,mww,10.0,355,0
-2026-11-18 18:07:31,"44 km NNE of Kilimatinde, Tanzania",4.3,mb,10.0,285,0
-2026-11-18 17:22:23,"4 km N of Tsunagi, Japan",5.3,mww,10.0,436,0
-2026-11-18 16:33:27,"9 km NW of Seeley Lake, Montana",2.7,ml,10.0,112,0
-2026-11-18 16:25:02,"83 km W of Lincoln City, Oregon",2.5,ml,-0.21,96,0
-2026-11-18 16:24:27,off the coast of Oregon,4.2,mb,10.0,271,0
-2026-11-18 16:06:51,"149 km SSW of Merizo Village, Guam",5.3,mb,10.0,432,0
-2026-11-18 13:58:45,"91 km SW of San Clemente Is. (NW tip), CA",3.3,ml,5.76,168,0
-2026-11-18 13:56:49,"33 km SE of Mina, Nevada",2.85,ml,7.1777,125,0
-2026-11-18 13:49:35,"64 km ESE of Sand Point, Alaska",2.8,ml,19.3,121,0
-2026-11-18 13:05:16,"65 km W of Petrolia, CA",2.77,md,10.0,118,0
-2026-11-18 12:59:35,"95 km SSW of Unalaska, Alaska",3.1,ml,33.7,148,0
-2026-11-18 12:46:07,"3 km N of Skwentna, Alaska",3.3,ml,78.5,168,0
+2026-11-10 03:37:46,"19 km WSW of Lata, Solomon Islands",5.2,mww,10.0,416,0
+2026-11-10 02:15:33,"61 km N of Charlotte Amalie, U.S. Virgin Islands",3.07,md,21.89,145,0
+2026-11-10 02:00:03,north of Franz Josef Land,4.9,mb,10.0,369,0
+2026-11-10 01:53:24,"Pulau Pulau Tanimbar, Indonesia",5.4,mb,10.0,449,0
+2026-11-10 01:49:48,"11 km E of Pāhala, Hawaii",2.58,ml,28.73,102,0
+2026-11-10 01:42:25,"6 km W of Takotna, Alaska",2.8,ml,145.2,121,0
+2026-11-09 23:45:26,south of the Fiji Islands,4.9,mb,175.527,369,0
+2026-11-09 22:56:58,"21 km W of Preston, Nevada",2.76,ml,3.8633,117,0
+2026-11-09 22:03:07,"103 km W of Attu Station, Alaska",4.7,mb,10.0,340,0
+2026-11-09 20:36:18,"76 km WNW of Petersville, Alaska",3.3,ml,5.0,168,0
+2026-11-09 19:27:54,"149 km NW of Port-Olry, Vanuatu",4.8,mb,10.0,354,0
+2026-11-09 19:09:47,south of the Fiji Islands,4.6,mb,519.944,326,0
+2026-11-09 18:51:45,"206 km E of Kirakira, Solomon Islands",4.6,mb,10.0,326,0
+2026-11-09 18:48:08,"57 km NNW of Yakutat, Alaska",3.2,ml,8.8,158,0
+2026-11-09 17:50:55,"15 km SSE of Larsen Bay, Alaska",3.4,ml,23.5,178,0
+2026-11-09 17:32:48,"48 km SSW of Boca de Yuma, Dominican Republic",3.63,md,79.0,203,0
+2026-11-09 17:29:42,"3 km NNE of Salamatof, Alaska",2.6,ml,70.8,104,0
+2026-11-09 15:28:29,"270 km SSW of Nikolski, Alaska",3.4,ml,20.0,178,0
+2026-11-09 15:27:46,"57 km S of Whites City, New Mexico",3.0,ml,5.5872,138,0
+2026-11-09 15:11:32,"75 km N of Charlotte Amalie, U.S. Virgin Islands",2.78,md,26.98,119,0
+2026-11-09 15:04:33,Mid-Indian Ridge,4.9,mb,10.0,369,0
+2026-11-09 14:55:47,"164 km E of Masohi, Indonesia",4.3,mb,10.0,284,0
+2026-11-09 14:02:50,"38 km WSW of Tyonek, Alaska",2.6,ml,92.7,104,0
+2026-11-09 13:23:51,"45 km E of Denali National Park, Alaska",2.7,ml,5.0,112,0
+2026-11-09 12:44:52,"16 km ESE of Pearsall, Texas",2.5,ml,7.024,96,0
+2026-11-09 12:28:18,"17 km NW of İmamoğlu, Turkey",4.7,mww,10.0,340,0
+2026-11-09 12:14:44,"Rat Islands, Aleutian Islands, Alaska",2.8,ml,15.1,121,0
+2026-11-09 11:39:10,"2 km SW of Pāhala, Hawaii",2.51,ml,30.95,97,0
+2026-11-09 11:25:07,"271 km N of Tobelo, Indonesia",4.7,mb,98.292,340,0
+2026-11-09 10:33:16,"76 km W of Murghob, Tajikistan",4.4,mb,10.0,298,0
+2026-11-09 10:23:53,"80 km ENE of Lagunas, Peru",5.3,mb,11.49,432,0
+2026-11-09 10:21:14,"226 km E of Levuka, Fiji",4.3,mb,595.79,284,0
+2026-11-09 10:08:45,south of the Fiji Islands,4.3,mb,530.544,284,0
+2026-11-09 09:53:38,"183 km E of Masohi, Indonesia",4.8,mb,10.0,354,0
+2026-11-09 09:48:27,"160 km E of Masohi, Indonesia",5.4,mww,10.0,449,0
+2026-11-09 09:11:17,western Xizang,4.1,mb,10.0,259,0
+2026-11-09 08:28:35,"48 km N of Petersville, Alaska",3.5,ml,112.3,188,0
+2026-11-09 08:22:13,"23 km SSW of Fiambalá, Argentina",4.2,mb,10.0,271,0
+2026-11-09 07:19:15,"59 km NW of San Antonio, Puerto Rico",3.51,md,18.0,190,0
+2026-11-09 07:04:13,"54 km S of Klyuchi, Russia",4.6,mb,154.988,326,0
+2026-11-09 05:50:17,"121 km NNW of Hicks Bay, New Zealand",4.1,mb,169.371,259,0
+2026-11-09 05:36:21,"5 km S of Pāhala, Hawaii",2.62,ml,12.46,106,0
+2026-11-09 05:16:56,"26 km SW of Lata, Solomon Islands",4.8,mb,10.0,354,0
+2026-11-09 05:01:53,"69 km ESE of Takahagi, Japan",4.6,mb,35.0,326,0
+2026-11-09 04:52:51,"106 km ENE of Hasaki, Japan",5.7,mww,24.173,507,0
+2026-11-09 04:49:24,"246 km W of Ferndale, California",3.8,mb,10.0,222,0
+2026-11-09 03:34:59,"30 km WSW of Lata, Solomon Islands",6.4,mww,17.0,631,0
+2026-11-09 02:40:30,"93 km ESE of Kyzyl-Eshme, Kyrgyzstan",4.4,mb,10.0,298,0
+2026-11-09 02:28:10,"15 km E of Pearsall, Texas",2.8,ml,7.1535,121,0
+2026-11-09 02:21:57,south of the Fiji Islands,4.9,mb,136.311,369,0
+2026-11-09 02:12:18,"70 km S of Yudomari, Japan",4.4,mb,51.061,298,0
+2026-11-09 01:11:31,"63 km NE of Keren, Eritrea",4.3,mb,10.0,284,0
+2026-11-09 00:46:59,south of the Fiji Islands,5.1,mb,535.494,400,0
+2026-11-09 00:44:35,"1 km NNW of The Geysers, CA",2.59,md,0.430000007152557,103,0
+2026-11-09 00:28:15,"5 km WSW of Westbrook, Texas",2.9,ml,7.2998,129,0
+2026-11-09 00:15:10,"13 km SSW of Susitna, Alaska",2.9,ml,60.9,129,0
+2026-11-08 22:51:23,"61 km WSW of Kahaluu-Keauhou, Hawaii",2.7,ml,5.61,112,0
+2026-11-08 22:30:10,"119 km SW of Kokopo, Papua New Guinea",4.7,mb,120.843,340,0
+2026-11-08 22:25:40,"85 km NE of Hasaki, Japan",4.4,mb,10.0,298,0
+2026-11-08 22:24:04,Mariana Islands region,4.4,mb,211.558,298,0
+2026-11-08 22:07:19,"19 km ESE of Masumbwe, Tanzania",4.1,mb,10.0,260,0
+2026-11-08 20:16:30,"43 km E of Onagawa Chō, Japan",4.5,mwr,55.699,312,0
+2026-11-08 20:11:09,"44 km NNW of Glacier View, Alaska",3.0,ml,20.9,138,0
+2026-11-08 19:20:31,off the coast of Oregon,4.4,mb,10.0,298,0
+2026-11-08 16:45:12,"117 km NE of Tobelo, Indonesia",4.6,mb,224.59,326,0
+2026-11-08 16:33:24,central Mid-Atlantic Ridge,4.8,mb,10.0,354,0
+2026-11-08 14:52:26,"88 km NE of Cruz Bay, U.S. Virgin Islands",3.42,md,21.53,180,0
+2026-11-08 14:46:03,"27 km NNW of Cooper Landing, Alaska",3.5,ml,33.3,192,0
+2026-11-08 13:55:17,"21 km W of Preston, Nevada",3.54,ml,4.7569,193,0
+2026-11-08 12:37:22,"126 km NNW of Charlotte Amalie, U.S. Virgin Islands",3.37,md,46.62,175,0
+2026-11-08 12:29:17,Southwest Indian Ridge,4.7,mb,10.0,340,0
+2026-11-08 11:58:32,"46 km NW of Huara, Chile",4.7,mwr,68.785,349,0
+2026-11-08 11:39:03,"23 km SE of Pinnacles, CA",2.5,md,9.40999984741211,96,0
+2026-11-08 11:10:08,"41 km WNW of Akhiok, Alaska",3.4,ml,5.0,178,0
+2026-11-08 11:08:14,"45 km NNE of Petersville, Alaska",2.6,ml,91.7,104,0
+2026-11-08 10:57:00,"124 km NNE of Vieques, Puerto Rico",3.58,md,71.0,197,0
+2026-11-08 10:34:25,"8 km SSE of Stonewall Gap, Colorado",3.4,ml,5.0,178,0
+2026-11-08 09:23:35,"137 km E of Miyako, Japan",4.7,mb,10.0,340,0
+2026-11-08 09:14:59,"22 km W of Volcano, Hawaii",2.52,ml,0.27,98,0
+2026-11-08 08:07:29,"95 km SSE of Port Graham, Alaska",2.5,ml,6.6,96,0
+2026-11-08 07:45:58,"8 km SSE of Maria Antonia, Puerto Rico",3.0,md,8.36,138,0
+2026-11-08 07:31:52,"18 km N of Darreh Shahr, Iran",4.3,mb,10.0,284,0
+2026-11-08 07:17:31,"2 km NNW of La Parguera, Puerto Rico",2.91,md,6.62,130,0
+2026-11-08 07:10:34,"15 km NNE of Milford, Utah",2.55,ml,3.34,100,0
+2026-11-08 07:02:49,"60 km WNW of San Antonio de los Cobres, Argentina",4.3,mb,223.654,284,0
+2026-11-08 06:30:19,"124 km NNE of Punta Cana, Dominican Republic",3.7,md,16.0,211,0
+2026-11-08 05:51:35,"16 km SW of Susitna, Alaska",3.0,ml,70.2,139,0
+2026-11-08 05:17:38,"73 km NNW of Chalkyitsik, Alaska",3.8,ml,3.5,222,0
+2026-11-08 04:59:00,"15 km SW of Georgetown, Idaho",2.52,ml,4.27,98,0
+2026-11-08 03:10:16,"35 km N of Sutton-Alpine, Alaska",2.6,ml,13.9,104,0
+2026-11-08 02:50:10,"76 km WNW of Murghob, Tajikistan",4.3,mb,95.394,284,0
+2026-11-08 01:53:16,"11 km W of Honmachi, Japan",4.5,mb,10.0,312,0
+2026-11-08 00:34:32,"91 km SSW of Nikolski, Alaska",2.6,ml,4.7,104,0
+2026-11-07 23:58:08,"87 km ESE of Kyzyl-Eshme, Kyrgyzstan",4.4,mb,10.0,298,0
+2026-11-07 23:27:09,"91 km ENE of Hihifo, Tonga",5.1,mb,10.0,400,0
+2026-11-07 23:25:35,"41 km WSW of Gadung, Philippines",4.9,mb,607.007,369,0
+2026-11-07 23:22:35,"77 km SW of La Gomera, Guatemala",4.5,mb,34.237,312,0
+2026-11-07 23:17:05,central Mid-Atlantic Ridge,5.8,mww,10.0,518,0
+2026-11-07 23:14:33,"91 km ESE of Kyzyl-Eshme, Kyrgyzstan",4.4,mb,10.0,298,0
+2026-11-07 21:47:14,"1 km WSW of La Parguera, Puerto Rico",3.02,md,8.03,140,0
+2026-11-07 20:55:38,"43 km ESE of Ambon, Indonesia",4.7,mb,136.656,340,0
+2026-11-07 20:49:35,"14 km NE of Milford, Utah",2.66,ml,4.64,109,0
+2026-11-07 19:55:10,"65 km WSW of Masachapa, Nicaragua",4.5,mb,37.054,312,0
+2026-11-07 19:45:08,"203 km SE of Unalaska, Alaska",4.0,ml,27.9,246,0
+2026-11-07 19:24:43,"1 km NW of Magas Arriba, Puerto Rico",2.5,md,14.4,96,0
+2026-11-07 18:10:56,"13 km NE of Milford, Utah",3.12,ml,3.5,150,0
+2026-11-07 17:58:54,"7 km SW of Nikolaevsk, Alaska",2.9,ml,76.6,129,0
+2026-11-07 17:17:38,"45 km NNW of Salinas, Ecuador",4.7,mb,10.0,340,0
+2026-11-07 16:29:24,"38 km NW of Beluga, Alaska",2.5,ml,81.6,96,0
+2026-11-07 16:04:35,"10 km NW of Hamakita, Japan",5.5,mww,38.081,507,0
+2026-11-07 16:01:52,"11 km ESE of Pedasí, Panama",4.5,mb,10.0,312,0
+2026-11-07 15:55:00,"251 km ESE of Tadine, New Caledonia",4.3,mb,10.0,284,0
+2026-11-07 15:43:14,"25 km S of Clayton, Idaho",2.6,ml,11.906,104,0
+2026-11-07 15:22:50,"77 km NNW of Khorixas, Namibia",4.9,mb,8.035,370,0
+2026-11-07 15:15:22,"101 km N of Yakutat, Alaska",2.6,ml,5.0,104,0
+2026-11-07 15:05:45,Fiji region,4.5,mb,571.898,312,0
+2026-11-07 12:35:09,"14 km NE of Milford, Utah",2.71,ml,5.23,113,0
+2026-11-07 11:53:43,"6 km E of Calumet, Oklahoma",3.38,ml,5.8,187,0
+2026-11-07 11:35:38,southern Mid-Atlantic Ridge,4.9,mb,10.0,369,0
+2026-11-07 11:07:43,"74 km NE of Hasaki, Japan",5.5,mww,31.748,474,0
+2026-11-07 10:53:12,"57 km SW of Ollagüe, Chile",4.5,mb,110.716,312,0
+2026-11-07 09:47:33,"156 km ESE of Modisi, Indonesia",4.7,mb,38.531,340,0
+2026-11-07 08:40:51,"33 km NNW of Culebra, Puerto Rico",3.1,md,71.09,148,0
+2026-11-07 08:38:10,"70 km NNW of San Antonio, Puerto Rico",3.23,md,21.17,161,0
+2026-11-07 08:03:36,"2 km N of Tyonek, Alaska",2.9,ml,70.8,129,0
+2026-11-07 07:46:31,central Mid-Atlantic Ridge,4.5,mb,10.0,312,0
+2026-11-07 07:14:10,South Sandwich Islands region,4.6,mb,103.682,326,0
+2026-11-07 07:07:49,"64 km SE of Denali National Park, Alaska",2.6,ml,134.4,104,0
+2026-11-07 06:53:50,"92 km W of Meulaboh, Indonesia",4.4,mb,50.0,298,0
+2026-11-07 05:36:55,"37 km E of Churubamba, Peru",4.3,mb,108.793,285,0
+2026-11-07 04:34:32,"29 km WNW of Valdez, Alaska",2.7,ml,17.9,112,0
+2026-11-07 02:47:40,"45 km NNE of Cruz Bay, U.S. Virgin Islands",2.74,md,47.57,116,0
+2026-11-07 02:47:04,"1 km S of Sabana Grande, Puerto Rico",2.68,md,16.3,110,0
+2026-11-07 02:17:26,"0 km ESE of Kasilof, Alaska",2.6,ml,62.2,104,0
+2026-11-07 01:18:03,"5 km E of Hoback, Wyoming",2.7,ml,5.0,112,0
+2026-11-07 00:37:43,"3 km NW of Little America, Wyoming",3.13,ml,-1.97,151,0
+2026-11-06 23:15:45,"75 km SSE of Kuril’sk, Russia",4.4,mb,78.827,298,0
+2026-11-06 22:56:22,"61 km WNW of Aleneva, Alaska",2.5,ml,69.5,96,0
+2026-11-06 22:37:54,"11 km ENE of Yigo Village, Guam",4.6,mb,113.394,327,0
+2026-11-06 22:08:38,"5 km NE of Kalaoa, Hawaii",2.9,ml,13.91,137,0
+2026-11-06 21:34:06,"39 km WNW of Preston, Nevada",2.77,ml,0.0,118,0
+2026-11-06 20:49:15,"Rat Islands, Aleutian Islands, Alaska",2.59,ml,3.47,103,0
+2026-11-06 20:26:35,"10 km WNW of Seldovia, Alaska",3.0,ml,57.4,139,0
+2026-11-06 20:00:13,"87 km NE of Adak, Alaska",3.2,ml,246.155,158,0
+2026-11-06 19:42:28,"91 km ESE of Ugashik, Alaska",2.5,ml,72.9,96,0
+2026-11-06 19:07:01,"36 km WNW of Poso, Indonesia",4.8,mb,10.0,354,0
+2026-11-06 19:06:54,"10 km ESE of Pedasí, Panama",4.4,mb,10.0,299,0
+2026-11-06 18:57:22,"103 km S of False Pass, Alaska",2.6,ml,15.2,104,0
+2026-11-06 17:53:25,"263 km E of Levuka, Fiji",4.3,mb,567.218,284,0
+2026-11-06 16:45:35,southern East Pacific Rise,4.6,mb,10.0,326,0
+2026-11-06 15:26:58,"101 km SSE of Palekastro, Greece",4.5,mb,40.657,312,0
+2026-11-06 15:17:17,"6 km NNW of Big Lake, Alaska",2.8,ml,14.9,121,0
+2026-11-06 13:52:56,"Bonin Islands, Japan region",4.2,mb,450.247,271,0
+2026-11-06 11:09:39,"58 km S of Whites City, New Mexico",2.5,ml,5.3308,96,0
+2026-11-06 10:59:41,"62 km NNE of Luquillo, Puerto Rico",3.15,md,60.24,153,0
+2026-11-06 10:39:27,"144 km SE of Hasaki, Japan",6.1,mww,29.0,589,0
+2026-11-06 10:30:47,"96 km W of Tuapejat, Indonesia",4.2,mb,10.0,271,0
+2026-11-06 10:12:58,"91 km SSW of Vilyuchinsk, Russia",4.5,mb,100.853,312,0
+2026-11-06 09:16:59,"37 km N of Charlotte Amalie, U.S. Virgin Islands",2.9,md,44.19,129,0
+2026-11-06 08:14:08,"87 km N of Isangel, Vanuatu",4.5,mb,246.521,312,0
+2026-11-06 06:44:09,"14 km N of Warner Springs, CA",2.6,ml,7.49,106,0
+2026-11-06 06:30:13,"52 km NNW of Karluk, Alaska",3.0,ml,90.4,138,0
+2026-11-06 06:28:26,"41 km SW of Balangonan, Philippines",4.9,mb,35.0,369,0
+2026-11-06 06:04:02,"20 km N of Charlotte Amalie, U.S. Virgin Islands",2.67,md,42.38,110,0
+2026-11-06 04:13:15,"185 km NNW of Gorontalo, Indonesia",4.4,mb,510.384,298,0
+2026-11-06 04:03:44,"1 km NW of Moca, Puerto Rico",3.45,md,59.0,183,0
+2026-11-06 03:57:49,"210 km W of Port Orford, Oregon",3.1,ml,10.0,148,0
+2026-11-06 03:09:34,"49 km WSW of Puerto, Chile",3.6,ml,25.803,200,0
+2026-11-06 02:35:25,"139 km SSE of False Pass, Alaska",4.7,mb,27.963,340,0
+2026-11-06 01:37:39,"58 km WNW of Isangel, Vanuatu",4.6,mb,83.271,326,0
+2026-11-06 00:57:41,"77 km W of Akhiok, Alaska",2.5,ml,4.4,96,0
+2026-11-06 00:37:40,"76 km ENE of Donggang, Taiwan",4.2,mb,10.0,271,0
+2026-11-06 00:02:25,"96 km NNW of Lae, Papua New Guinea",4.6,mb,97.804,326,0
+2026-11-05 23:29:25,"138 km SSE of False Pass, Alaska",3.6,ml,10.0,199,0
+2026-11-05 23:09:33,"13 km S of Santa Isabel, Puerto Rico",2.95,md,9.29,134,0
+2026-11-05 23:04:57,"147 km SSE of False Pass, Alaska",4.6,mb,16.134,326,0
+2026-11-05 22:34:48,south of the Fiji Islands,4.6,mb,523.445,326,0
+2026-11-05 22:33:58,"78 km N of Chickaloon, Alaska",2.8,ml,48.9,121,0
+2026-11-05 20:50:33,"32 km SE of Skwentna, Alaska",2.5,ml,68.7,96,0
+2026-11-05 20:31:55,"91 km SE of Akutan, Alaska",2.5,ml,29.2,96,0
+2026-11-05 20:29:39,"88 km SSE of Akutan, Alaska",2.6,ml,29.4,104,0
+2026-11-05 18:59:01,"37 km SSW of Masjed Soleymān, Iran",4.4,mb,10.0,298,0
+2026-11-05 18:05:43,"36 km E of Watari, Japan",4.6,mb,87.44,326,0
+2026-11-05 17:21:45,Fiji region,6.1,mww,535.0,572,0
+2026-11-05 16:56:25,"130 km NE of Thang, India",5.0,mb,76.944,385,0
+2026-11-05 16:44:45,"218 km ENE of Levuka, Fiji",4.3,mb,558.78,284,0
+2026-11-05 13:37:07,"3 km WNW of Orocovis, Puerto Rico",2.78,md,35.08,119,0
+2026-11-05 11:46:26,"112 km E of Chignik, Alaska",2.5,ml,15.4,96,0
+2026-11-05 10:50:47,"110 km ESE of Akutan, Alaska",3.3,ml,16.0,168,0
+2026-11-05 10:31:13,"6 km ENE of Calumet, Oklahoma",2.75,ml,6.63,116,0
+2026-11-05 10:09:33,Sea of Okhotsk,4.8,mb,554.419,354,0
+2026-11-05 09:48:05,"120 km SW of Nikolski, Alaska",3.4,ml,19.4,178,0
+2026-11-05 09:45:20,"117 km SW of Nikolski, Alaska",3.5,ml,32.3,188,0
+2026-11-05 09:44:23,"120 km SW of Nikolski, Alaska",3.2,ml,20.4,158,0
+2026-11-05 09:34:43,"61 km SW of Akhiok, Alaska",2.6,ml,46.8,104,0
+2026-11-05 09:22:32,"19 km NNW of Masumbwe, Tanzania",5.1,mb,10.0,411,0
+2026-11-05 09:14:44,"116 km SW of Nikolski, Alaska",3.8,ml,28.739,222,0
+2026-11-05 08:59:29,"115 km SW of Nikolski, Alaska",3.6,mb,43.01,199,0
+2026-11-05 08:32:02,"68 km S of Unalaska, Alaska",3.9,mb,40.642,234,0
+2026-11-05 06:26:43,"70 km SSE of Akutan, Alaska",2.8,ml,20.1,121,0
+2026-11-05 06:02:45,"68 km S of Unalaska, Alaska",2.5,ml,38.8,96,0
+2026-11-05 05:00:45,"59 km SSE of Adak, Alaska",2.5,ml,29.5,96,0
+2026-11-05 04:56:02,"111 km W of Petrolia, CA",4.96,mw,10.0,434,1
+2026-11-05 04:38:13,"273 km SSE of Perryville, Alaska",3.5,ml,20.0,188,0
+2026-11-05 04:37:16,"91 km SSE of King Cove, Alaska",2.8,ml,10.1,121,0
+2026-11-05 04:20:56,"22 km S of Funny River, Alaska",3.0,ml,64.5,138,0
+2026-11-05 03:43:29,"23 km S of Funny River, Alaska",2.6,ml,64.1,104,0
+2026-11-05 02:40:17,"148 km SW of Adak, Alaska",2.8,ml,19.3,121,0
+2026-11-05 01:35:51,West Chile Rise,4.5,mb,10.0,312,0
+2026-11-05 01:07:21,"52 km WNW of Ninilchik, Alaska",2.6,ml,106.4,104,0
+2026-11-05 00:49:15,"226 km ENE of Nagqu, China",4.1,mb,10.0,259,0
+2026-11-05 00:23:17,"10 km WSW of Dinar, Turkey",4.1,mb,10.0,259,0
+2026-11-04 23:55:50,"106 km N of Isabela, Puerto Rico",3.23,md,26.44,161,0
+2026-11-04 21:59:55,"26 km NW of Pāhala, Hawaii",3.12,ml,-2.1,150,0
+2026-11-04 21:32:02,"52 km E of Port Alsworth, Alaska",2.7,ml,154.7,112,0
+2026-11-04 21:24:24,south of the Fiji Islands,4.6,mb,502.294,326,0
+2026-11-04 20:06:06,South Indian Ocean,4.5,mb,10.0,312,0
+2026-11-04 19:55:26,"2 km W of Chinandega, Nicaragua",4.5,mb,159.022,312,0
+2026-11-04 19:53:34,"52 km SW of Akhiok, Alaska",2.5,ml,1.3,96,0
+2026-11-04 19:45:09,"56 km NW of Ninilchik, Alaska",2.7,ml,100.9,112,0
+2026-11-04 19:39:02,"14 km E of Chenega, Alaska",2.6,ml,26.9,104,0
+2026-11-04 19:22:20,"30 km S of Adak, Alaska",4.2,mb,74.504,271,0
+2026-11-04 19:15:13,"21 km N of Searles Valley, CA",2.69,ml,2.49,111,0
+2026-11-04 18:59:30,"21 km N of Searles Valley, CA",3.12,ml,2.64,150,0
+2026-11-04 18:54:49,"47 km SSW of Jurm, Afghanistan",4.2,mb,199.264,271,0
+2026-11-04 17:28:36,"18 km SSW of Denali National Park, Alaska",2.6,ml,5.0,104,0
+2026-11-04 17:09:51,"106 km NNE of Punta Cana, Dominican Republic",3.49,md,10.0,187,0
+2026-11-04 16:59:23,"100 km NNE of Punta Cana, Dominican Republic",4.21,md,11.0,273,0
+2026-11-04 14:59:59,"83 km SW of Nanwalek, Alaska",2.5,ml,68.7,96,0
+2026-11-04 14:56:15,"107 km SSW of Colonia, Micronesia",4.5,mb,10.0,312,0
+2026-11-04 12:22:50,"78 km S of Nikolski, Alaska",4.3,mb,11.588,284,0
+2026-11-04 12:14:45,"127 km SSW of Kokopo, Papua New Guinea",4.3,mb,10.0,284,0
+2026-11-04 12:12:50,"4 km WSW of Tyonek, Alaska",2.8,ml,75.8,121,0
+2026-11-04 11:53:35,"15 km NNE of Milford, Utah",2.53,ml,3.82,98,0
+2026-11-04 11:15:40,"92 km SE of Ugashik, Alaska",2.5,ml,3.3,96,0
+2026-11-04 10:17:33,"24 km W of Garden City, Texas",2.5,ml,7.1045,96,0
+2026-11-04 08:34:34,"74 km E of Cantwell, Alaska",3.2,ml,5.0,158,0
+2026-11-04 07:57:42,"98 km SSW of Nikolski, Alaska",3.2,ml,10.1,158,0
+2026-11-04 07:40:12,"207 km ESE of Sarangani, Philippines",5.0,mb,49.074,385,0
+2026-11-04 07:19:22,"82 km S of Perryville, Alaska",2.6,ml,16.6,104,0
+2026-11-04 06:57:35,"53 km ENE of Pedro Bay, Alaska",3.0,ml,132.0,138,0
+2026-11-04 06:30:30,"102 km ENE of Chignik, Alaska",2.5,ml,21.5,96,0
+2026-11-04 06:11:30,"8 km SSE of Maria Antonia, Puerto Rico",2.81,md,11.7,121,0
+2026-11-04 06:08:49,"40 km WSW of Covenant Life, Alaska",3.2,ml,5.0,158,0
+2026-11-04 05:51:19,"59 km SSE of Beaver, Alaska",2.5,ml,4.9,96,0
+2026-11-04 05:13:47,"40 km NW of San Antonio, Puerto Rico",3.05,md,14.09,143,0
+2026-11-04 05:12:40,"32 km NW of San Antonio, Puerto Rico",3.03,md,15.43,141,0
+2026-11-04 04:49:27,"203 km S of Sand Point, Alaska",3.0,ml,35.0,138,0
+2026-11-04 04:18:29,"60 km NNE of Ouzinkie, Alaska",2.6,ml,38.6,104,0
+2026-11-04 03:17:35,"30 km SSE of Skwentna, Alaska",3.4,ml,83.0,178,0
+2026-11-04 03:06:09,"48 km WNW of Nanwalek, Alaska",2.6,ml,76.7,104,0
+2026-11-04 02:40:29,"Bonin Islands, Japan region",4.2,mb,429.393,271,0
+2026-11-04 02:26:30,"33 km SSW of Nanwalek, Alaska",2.7,ml,61.0,112,0
+2026-11-04 02:15:15,"46 km NE of Samaná, Dominican Republic",3.56,md,26.0,195,0
+2026-11-04 01:46:14,"49 km SSW of Sand Point, Alaska",2.5,ml,50.2,96,0
+2026-11-04 01:34:55,"65 km ESE of Sand Point, Alaska",2.6,ml,5.3,104,0
+2026-11-04 01:15:43,"3 km SE of Meno, Oklahoma",3.18,ml,6.47,159,0
+2026-11-04 01:13:32,"15 km ENE of Ferry, Alaska",2.7,ml,0.0,112,0
+2026-11-04 00:48:30,"3 km SE of Meno, Oklahoma",3.57,ml,6.79,202,0
+2026-11-04 00:37:06,"58 km SW of Tatitlek, Alaska",2.5,ml,14.6,96,0
+2026-11-04 00:32:59,Fiji region,4.6,mb,556.459,326,0
+2026-11-04 00:02:18,"103 km SSE of King Cove, Alaska",2.6,ml,5.0,104,0
+2026-11-03 23:48:27,"105 km SSE of Sand Point, Alaska",2.6,ml,14.3,104,0
+2026-11-03 23:47:12,"91 km SSE of Sand Point, Alaska",2.7,ml,2.4,112,0
+2026-11-03 23:10:13,"79 km SW of Unalaska, Alaska",2.5,ml,9.4,96,0
+2026-11-03 22:50:33,"99 km ESE of Kyzyl-Eshme, Kyrgyzstan",4.5,mb,10.0,312,0
+2026-11-03 22:27:59,"252 km ENE of Levuka, Fiji",4.4,mb,541.868,298,0
+2026-11-03 21:34:08,"91 km ESE of Kyzyl-Eshme, Kyrgyzstan",5.2,mww,10.0,416,0
+2026-11-03 19:35:51,"7 km NNE of Delta, B.C., MX",2.5,ml,15.52,97,0
+2026-11-03 19:18:10,"7 km NNE of Delta, B.C., MX",2.95,ml,16.29,134,0
+2026-11-03 18:56:43,"32 km SE of Akutan, Alaska",2.6,ml,79.7,104,0
+2026-11-03 18:27:31,"9 km N of Delta, B.C., MX",4.8869503562808,mw,15.59,540,0
+2026-11-03 18:21:13,Mid-Indian Ridge,5.2,mb,10.0,416,0
+2026-11-03 18:17:13,"8 km NNE of Delta, B.C., MX",3.47,ml,16.46,186,0
+2026-11-03 18:12:48,"55 km SE of Unalaska, Alaska",2.5,ml,27.3,96,0
+2026-11-03 18:11:58,"7 km N of Point Possession, Alaska",3.0,ml,60.4,139,0
+2026-11-03 17:40:56,"64 km SE of Adak, Alaska",2.9,ml,22.5,129,0
+2026-11-03 17:28:41,"66 km E of Port Alsworth, Alaska",2.6,ml,153.1,104,0
+2026-11-03 17:10:16,"41 km SW of Atka, Alaska",2.9,ml,78.4,129,0
+2026-11-03 17:07:50,"57 km SW of Zahedan, Iran",4.1,mb,10.0,259,0
+2026-11-03 16:56:42,"53 km W of Anchor Point, Alaska",2.5,ml,102.7,96,0
+2026-11-03 16:48:57,"67 km SE of Adak, Alaska",3.6,ml,35.0,199,0
+2026-11-03 16:48:12,"Volcano Islands, Japan region",5.2,mww,129.171,416,0
+2026-11-03 16:38:55,"124 km SSW of Nikolski, Alaska",2.5,ml,10.0,96,0
+2026-11-03 16:30:31,south of the Fiji Islands,4.3,mb,500.022,284,0
+2026-11-03 15:37:51,"85 km S of Gorontalo, Indonesia",4.8,mb,136.685,354,0
+2026-11-03 15:23:20,"103 km ENE of Chignik, Alaska",2.5,ml,80.2,96,0
+2026-11-03 15:22:04,"38 km SSE of Yilan, Taiwan",4.3,mb,12.86,284,0
+2026-11-03 14:23:59,"23 km SW of Amorgós, Greece",4.1,mb,10.0,259,0
+2026-11-03 14:23:00,"57 km SW of Ollagüe, Chile",4.1,mb,119.327,259,0
+2026-11-03 14:02:25,"72 km S of Xinyuan, China",4.4,mb,10.0,298,0
+2026-11-03 13:34:04,South Sandwich Islands region,5.0,mb,133.113,385,0
+2026-11-03 13:21:35,"130 km SSW of Nikolski, Alaska",3.1,ml,1.8,148,0
+2026-11-03 13:04:52,"7 km NNE of Esterhazy, Canada",4.0,mb,10.001,246,0
+2026-11-03 12:37:46,"54 km WNW of Nanwalek, Alaska",2.6,ml,98.3,104,0
+2026-11-03 12:15:23,"29 km NNW of Beluga, Alaska",2.5,ml,70.5,96,0
+2026-11-03 11:06:20,"87 km SE of Akutan, Alaska",2.8,ml,15.3,121,0
+2026-11-03 11:03:47,"101 km SSE of Palekastro, Greece",4.9,mb,45.662,369,0
+2026-11-03 10:12:27,"80 km ENE of Port Alsworth, Alaska",2.5,ml,124.8,96,0
+2026-11-03 09:13:14,"24 km NNW of Rioblanco, Colombia",5.4,mww,10.0,513,0
+2026-11-03 08:31:06,"9 km N of Susitna, Alaska",2.5,ml,51.5,96,0
+2026-11-03 07:43:53,"56 km NW of Finschhafen, Papua New Guinea",4.5,mb,67.39,312,0
+2026-11-03 06:12:47,"143 km S of Unalaska, Alaska",3.1,ml,19.3,148,0
+2026-11-03 06:02:38,"261 km E of Port Mathurin, Mauritius",4.5,mb,10.0,312,0
+2026-11-03 05:40:18,"6 km S of Asahi, Japan",4.8,mwr,52.267,354,0
+2026-11-03 05:23:44,"31 km E of Mawlaik, Burma (Myanmar)",4.5,mb,116.353,312,0
+2026-11-03 05:13:09,"30 km SW of Salmon, Idaho",2.5,ml,10.59,96,0
+2026-11-03 05:08:17,"98 km SSE of Nikolski, Alaska",2.8,ml,4.4,121,0
+2026-11-03 04:12:02,"57 km W of Nanwalek, Alaska",2.5,ml,91.1,96,0
+2026-11-03 04:04:13,"8 km NW of Puerto Real, Puerto Rico",2.84,md,98.37,124,0
+2026-11-03 03:34:01,"25 km N of Tierras Nuevas Poniente, Puerto Rico",2.54,md,32.53,99,0
+2026-11-03 03:13:12,"74 km E of Petropavlovsk-Kamchatsky, Russia",4.7,mb,75.58,340,0
+2026-11-03 03:02:49,"6 km NNE of Delta, B.C., MX",3.28,ml,20.3,166,0
+2026-11-03 03:02:49,"3 km NNE of Ejido Nuevo León, Mexico",3.1,ml,10.0,148,0
+2026-11-03 02:41:55,"12 km WNW of Nikiski, Alaska",2.8,ml,78.6,121,0
+2026-11-03 01:41:27,"25 km NNE of Camiña, Chile",4.3,mb,106.613,284,0
+2026-11-03 01:33:01,"7 km NNE of Delta, B.C., MX",2.75,ml,19.49,116,0
+2026-11-03 00:34:05,"51 km E of Chignik, Alaska",3.1,ml,53.2,148,0
+2026-11-03 00:27:57,"88 km W of Akhiok, Alaska",3.4,ml,25.3,178,0
+2026-11-03 00:27:08,"168 km ENE of Nagqu, China",4.2,mb,10.0,271,0
+2026-11-02 23:35:13,"63 km W of Flaxmere, New Zealand",4.1,mwr,62.335,259,0
+2026-11-02 23:26:35,"15 km NNE of Milford, Utah",2.58,ml,3.37,102,0
+2026-11-02 23:12:52,"26 km SE of Susitna North, Alaska",2.6,ml,2.0,104,0
+2026-11-02 22:43:07,"88 km SSE of Akutan, Alaska",2.7,ml,22.0,112,0
+2026-11-02 22:34:01,"133 km WSW of Adak, Alaska",2.8,ml,25.7,121,0
+2026-11-02 22:14:59,"9 km W of Manley Hot Springs, Alaska",2.5,ml,15.7,96,0
+2026-11-02 21:10:29,"201 km W of Port McNeill, Canada",4.2,mb,10.0,271,0
+2026-11-02 21:02:08,"8 km E of Lower Lake, CA",2.79,md,7.11999988555908,120,0
+2026-11-02 20:54:53,"186 km ENE of Nagqu, China",4.5,mb,10.0,312,0
+2026-11-02 20:54:25,"226 km NW of Port-Olry, Vanuatu",4.6,mb,10.0,326,0
+2026-11-02 20:34:16,"8 km E of Lower Lake, CA",2.51,md,0.930000007152557,97,0
+2026-11-02 20:18:35,"90 km E of Xiazhuang, China",4.3,mb,10.0,284,0
+2026-11-02 19:59:04,"168 km SE of San Jose Village, Northern Mariana Islands",4.5,mb,10.0,312,0
+2026-11-02 19:40:23,"52 km WNW of Ninilchik, Alaska",2.7,ml,111.8,112,0
+2026-11-02 19:01:12,"52 km W of Ollagüe, Chile",4.2,mb,124.438,271,0
+2026-11-02 18:54:23,"49 km N of Comarapa, Bolivia",4.4,mb,10.0,298,0
+2026-11-02 18:33:10,"212 km ENE of Nagqu, China",4.5,mb,10.0,312,0
+2026-11-02 16:58:25,"Izu Islands, Japan region",4.0,mb,399.286,246,0
+2026-11-02 16:49:17,"81 km SSE of Palekastro, Greece",5.3,mb,48.525,432,0
+2026-11-02 16:33:20,"69 km NE of Makubetsu, Japan",4.0,mb,329.961,246,0
+2026-11-02 15:35:12,"193 km ENE of Nagqu, China",4.7,mb,10.0,340,0
+2026-11-02 15:28:13,"50 km WSW of Huarmey, Peru",5.1,mb,67.239,403,0
+2026-11-02 15:21:22,"38 km SSW of Makurazaki, Japan",4.4,mb,147.202,298,0
+2026-11-02 15:14:50,"7 km NW of The Geysers, CA",2.71,md,2.78999996185303,114,0
+2026-11-02 14:05:23,south of the Fiji Islands,4.7,mb,502.364,340,0
+2026-11-02 13:54:35,"13 km NE of Beersheba Springs, Tennessee",2.54,md,15.79,100,0
+2026-11-02 13:40:53,"63 km SE of Pedro Bay, Alaska",3.1,ml,108.9,148,0
+2026-11-02 12:31:56,"3 km SW of Brawley, CA",2.89,ml,15.81,130,0
+2026-11-02 11:18:36,Banda Sea,4.4,mb,134.744,298,0
+2026-11-02 11:13:54,"72 km ENE of Lime Village, Alaska",2.5,ml,5.0,96,0
+2026-11-02 10:11:26,"5 km NE of Aíyira, Greece",4.4,mb,10.0,298,0
+2026-11-02 09:23:36,"2 km WNW of Concord, CA",2.54,md,14.9799995422363,111,0
+2026-11-02 08:59:22,"100 km SSE of Palekastro, Greece",4.7,mb,40.168,340,0
+2026-11-02 08:42:47,"113 km SW of Basco, Philippines",4.7,mb,35.0,340,0
+2026-11-02 08:13:14,"19 km WNW of Tomohon, Indonesia",5.1,mb,196.646,400,0
+2026-11-02 07:50:10,"9 km NNE of Delta, B.C., MX",3.16,ml,15.59,154,0
+2026-11-02 06:52:59,"125 km NNW of Naisano Dua, Indonesia",4.3,mb,10.0,284,0
+2026-11-02 06:14:27,"10 km SSE of Stonewall Gap, Colorado",2.6,ml,5.0,104,0
+2026-11-02 05:19:50,"175 km WNW of Panguna, Papua New Guinea",4.9,mb,87.891,370,0
+2026-11-02 05:10:51,"106 km E of Levuka, Fiji",4.1,mb,635.184,259,0
+2026-11-02 04:45:48,"201 km NE of Kuril’sk, Russia",4.6,mb,10.0,326,0
+2026-11-02 04:28:34,"240 km E of Levuka, Fiji",4.3,mb,580.891,284,0
+2026-11-02 04:15:23,"12 km ESE of Leilani Estates, Hawaii",2.79,ml,7.21,120,0
+2026-11-02 03:40:47,"83 km E of Cruz Bay, U.S. Virgin Islands",3.0,md,36.3,138,0
+2026-11-02 03:27:58,"9 km E of Gilroy, CA",2.51,md,5.61999988555908,98,0
+2026-11-02 02:46:55,south of the Fiji Islands,4.1,mb,526.37,259,0
+2026-11-02 02:43:47,Mid-Indian Ridge,4.7,mb,10.0,340,0
+2026-11-02 02:24:03,"135 km SW of Lorengau, Papua New Guinea",4.5,mb,10.0,312,0
+2026-11-02 02:23:33,"3 km ESE of Berkeley, CA",2.64,md,9.88000011444092,146,0
+2026-11-02 02:23:08,"64 km SE of Yilan, Taiwan",4.5,mb,55.087,312,0
+2026-11-02 01:54:55,"288 km SSE of Muroto-misakicho, Japan",4.5,mb,510.072,312,0
+2026-11-02 01:32:52,"37 km NNW of Creston, Canada",2.51,ml,1.99,97,0
+2026-11-02 01:20:40,"10 km S of Santa Isabel, Puerto Rico",2.52,md,11.86,98,0
+2026-11-02 01:18:16,Kermadec Islands region,5.1,mb,10.0,400,0
+2026-11-02 00:53:10,Banda Sea,5.1,mb,93.548,400,0
+2026-11-02 00:29:44,"135 km N of Ruteng, Indonesia",4.1,mb,543.9,259,0
+2026-11-01 23:18:05,"86 km WNW of Abra Pampa, Argentina",4.5,mb,243.598,312,0
+2026-11-01 22:58:31,"21 km N of Pilot Point, Alaska",2.5,ml,190.7,96,0
+2026-11-01 22:22:43,Mid-Indian Ridge,4.6,mb,10.0,326,0
+2026-11-01 21:26:57,Kermadec Islands region,4.7,mb,150.95,340,0
+2026-11-01 20:02:05,"7 km ENE of Ridgeway, Alaska",2.7,ml,52.1,112,0
+2026-11-01 19:50:03,"30 km WSW of Puerto Madero, Mexico",4.2,mb,57.604,271,0
+2026-11-01 18:53:57,Mid-Indian Ridge,4.8,mb,10.0,354,0
+2026-11-01 18:42:57,"101 km SW of Basco, Philippines",4.6,mb,38.488,326,0
+2026-11-01 18:42:03,"70 km W of Ollagüe, Chile",4.1,mb,117.203,259,0
+2026-11-01 18:34:39,Mid-Indian Ridge,5.0,mb,10.0,385,0
+2026-11-01 18:30:23,Mid-Indian Ridge,4.6,mb,10.0,326,0
+2026-11-01 17:57:44,"117 km NNE of Barishal, Pakistan",4.1,mb,10.0,259,0
+2026-11-01 17:11:56,South Sandwich Islands region,5.1,mb,108.234,400,0
+2026-11-01 17:01:18,"78 km SSE of Yonakuni, Japan",4.7,mb,18.483,340,0
+2026-11-01 15:40:25,"14 km ESE of Pearsall, Texas",2.5,ml,6.7288,96,0
+2026-11-01 15:40:02,"55 km S of Whites City, New Mexico",2.7,ml,7.2278,112,0
+2026-11-01 14:33:24,"104 km NNW of San Antonio, Puerto Rico",3.46,md,28.0,184,0
+2026-11-01 12:55:48,"77 km N of Charlotte Amalie, U.S. Virgin Islands",3.22,md,19.36,160,0
+2026-11-01 12:40:03,"10 km S of Santa Isabel, Puerto Rico",3.28,md,13.96,166,0
+2026-11-01 12:31:43,"66 km W of Petrolia, CA",2.72,md,0.540000021457672,114,0
+2026-11-01 12:08:30,"203 km NW of Port-Olry, Vanuatu",4.8,mb,10.0,354,0
+2026-11-01 11:56:51,"176 km NW of Port-Olry, Vanuatu",4.8,mb,10.0,354,0
+2026-11-01 11:47:03,"165 km NW of Port-Olry, Vanuatu",6.0,mww,10.0,554,0
+2026-11-01 11:44:26,"14 km NW of Whites City, New Mexico",2.8,ml,5.415,121,0
+2026-11-01 11:30:21,"24 km SE of Kasilof, Alaska",4.3,ml,70.4,329,1
+2026-11-01 11:03:46,"37 km SSE of Farkhār, Afghanistan",4.3,mb,133.873,284,0
+2026-11-01 10:56:45,"150 km SW of Adak, Alaska",4.2,ml,23.1,271,0
+2026-11-01 10:56:45,"150 km SW of Adak, Alaska",4.2,ml,23.1,271,0
+2026-11-01 10:56:19,"147 km WSW of Adak, Alaska",4.2,mb,31.862,271,0
+2026-11-01 10:44:23,"15 km NNE of Semboku, Japan",4.3,mb,120.367,284,0
+2026-11-01 10:31:55,"253 km S of Ambon, Indonesia",4.4,mb,377.883,298,0
+2026-11-01 10:19:00,"118 km E of Miyako, Japan",4.2,mb,39.028,271,0
+2026-11-01 09:57:01,"128 km SSE of False Pass, Alaska",2.9,ml,35.4,129,0
+2026-11-01 09:50:28,"25 km WSW of Aleneva, Alaska",2.5,ml,45.9,96,0
+2026-11-01 08:21:45,"155 km SSE of False Pass, Alaska",3.1,ml,33.7,148,0
+2026-11-01 08:20:07,"33 km SE of Jiufen, Taiwan",4.8,mb,118.799,358,0
+2026-11-01 08:16:53,"10 km WSW of Stanton, Texas",2.7,ml,8.8135,112,0
+2026-11-01 07:55:18,"17 km SSW of Weston, Colorado",3.7,mwr,9.248,213,0
+2026-11-01 07:37:47,"191 km NW of Port-Olry, Vanuatu",4.7,mb,10.0,340,0
+2026-11-01 07:00:54,"201 km NW of Port-Olry, Vanuatu",5.1,mb,10.0,400,0
+2026-11-01 06:56:56,"92 km SE of Akutan, Alaska",3.3,ml,14.5,168,0
+2026-11-01 06:51:10,"31 km W of Yachats, Oregon",2.62,ml,5.2,106,0
+2026-11-01 06:26:42,"203 km NW of Port-Olry, Vanuatu",5.4,mww,10.0,449,0
+2026-11-01 05:54:30,"29 km WNW of Nikiski, Alaska",3.2,ml,87.1,158,0
+2026-11-01 05:47:37,"85 km SSE of Akutan, Alaska",2.9,ml,20.7,129,0
+2026-11-01 05:31:54,"71 km NNW of San Antonio de los Cobres, Argentina",4.8,mww,202.07,354,0
+2026-11-01 04:26:08,"44 km NE of Cruz Bay, U.S. Virgin Islands",2.66,md,3.47,109,0
+2026-11-01 03:43:08,"256 km WSW of Adak, Alaska",3.0,ml,17.6,138,0
+2026-11-01 02:48:59,"71 km SSE of Perryville, Alaska",3.2,ml,19.2,158,0
+2026-11-01 02:43:07,"55 km NNE of Gabbs, Nevada",2.91,ml,12.1091,130,0
+2026-11-01 02:29:20,"183 km SW of Nikolski, Alaska",3.7,ml,90.5,211,0
+2026-11-01 01:24:52,"55 km SSW of Ollagüe, Chile",4.5,mb,120.437,312,0
+2026-11-01 00:49:13,"116 km SE of Bushehr, Iran",4.0,mb,10.0,246,0
+2026-11-01 00:27:23,"58 km SW of Adak, Alaska",2.7,ml,18.3,112,0
+2026-10-31 23:57:55,"199 km NW of Port-Olry, Vanuatu",4.8,mb,10.0,354,0
+2026-10-31 23:21:44,"63 km W of Petrolia, CA",2.7,md,-0.180000007152557,112,0
+2026-10-31 23:17:43,"10 km W of Hope, Alaska",3.0,ml,31.4,139,0
+2026-10-31 22:42:39,"200 km NW of Port-Olry, Vanuatu",5.2,mb,10.0,416,0
+2026-10-31 22:15:02,"58 km SSE of Shima, Japan",6.0,mww,352.449,563,0
+2026-10-31 21:57:55,"57 km SW of Adak, Alaska",2.6,ml,18.2,104,0
+2026-10-31 21:20:39,"115 km SE of Bushehr, Iran",5.0,mb,10.0,385,0
+2026-10-31 21:03:19,"18 km NNE of Tierras Nuevas Poniente, Puerto Rico",2.77,md,68.05,118,0
+2026-10-31 20:14:18,"80 km S of Perryville, Alaska",2.9,ml,10.0,129,0
+2026-10-31 19:58:08,"4 km SSE of Maria Antonia, Puerto Rico",3.15,md,14.85,153,0
+2026-10-31 18:51:02,"111 km ESE of Atka, Alaska",4.5,mb,44.87,312,0
+2026-10-31 18:50:58,"121 km SE of Atka, Alaska",4.5,ml,1.0,312,0
+2026-10-31 17:16:16,"54 km W of Gerāsh, Iran",4.3,mb,10.0,284,0
+2026-10-31 16:44:50,"27 km WSW of Westley, CA",2.92,md,2.42000007629395,131,0
+2026-10-31 16:41:34,"227 km SSE of Atka, Alaska",3.5,ml,10.0,188,0
+2026-10-31 15:50:18,"4 km E of La Miel, Panama",5.2,mww,10.0,433,0
+2026-10-31 15:36:51,"73 km SE of False Pass, Alaska",2.9,ml,29.978,129,0
+2026-10-31 15:32:35,"35 km WNW of Ninilchik, Alaska",2.7,ml,80.0,112,0
+2026-10-31 15:10:11,"100 km SSW of Nikolski, Alaska",3.4,ml,10.0,178,0
+2026-10-31 13:56:59,"295 km ESE of Tadine, New Caledonia",4.5,mb,10.0,312,0
+2026-10-31 13:38:39,"190 km NNW of Nagqu, China",4.3,mb,10.0,284,0
+2026-10-31 13:31:14,"62 km NNW of Claveria, Philippines",4.4,mb,35.0,298,0
+2026-10-31 13:17:29,"92 km NE of Cruz Bay, U.S. Virgin Islands",3.77,md,20.0,219,0
+2026-10-31 13:10:08,Banda Sea,4.3,mb,254.829,284,0
+2026-10-31 12:52:32,"105 km SSE of Sand Point, Alaska",2.5,ml,35.0,96,0
+2026-10-31 11:31:12,"196 km NW of Port-Olry, Vanuatu",5.0,mww,10.0,385,0
+2026-10-31 10:42:10,Fiji region,4.4,mb,575.79,298,0
+2026-10-31 09:30:49,"95 km NNW of Sandy Ground Village, Anguilla",3.1,md,17.59,148,0
+2026-10-31 09:18:32,"236 km NW of Port-Olry, Vanuatu",4.9,mb,10.0,369,0
+2026-10-31 09:15:52,"213 km W of Sola, Vanuatu",4.9,mww,10.0,369,0
+2026-10-31 08:45:24,"60 km ESE of Boca de Yuma, Dominican Republic",3.21,md,76.39,159,0
+2026-10-31 08:10:00,"80 km SSE of Akutan, Alaska",2.8,ml,35.0,121,0
+2026-10-31 05:52:03,"222 km ENE of Nagqu, China",4.4,mb,10.0,298,0
+2026-10-31 05:29:19,"35 km SE of Vilyuchinsk, Russia",4.4,mb,97.05,298,0
+2026-10-31 05:12:44,"51 km SSW of Nikolski, Alaska",3.4,ml,35.0,178,0
+2026-10-31 04:52:17,"8 km NW of Junction, Utah",2.97,ml,8.74,136,0
+2026-10-31 04:44:15,"8 km NW of Junction, Utah",3.3,ml,3.96,169,0
+2026-10-31 03:14:13,"Izu Islands, Japan region",4.6,mb,10.0,326,0
+2026-10-31 02:37:19,central Mid-Atlantic Ridge,4.5,mb,10.0,312,0
+2026-10-31 01:21:36,"84 km S of Severo-Kuril’sk, Russia",4.3,mb,84.736,284,0
+2026-10-31 01:07:25,"290 km W of Adak, Alaska",2.6,ml,29.6,104,0
+2026-10-31 01:01:59,"35 km SSE of Sykiá, Greece",4.2,mwr,10.0,271,0
+2026-10-31 00:32:46,"223 km SE of Katsuura, Japan",4.5,mb,10.0,312,0
+2026-10-31 00:26:35,"97 km ENE of Port-Olry, Vanuatu",4.8,mb,10.0,354,0
+2026-10-31 00:04:38,"101 km S of Sand Point, Alaska",3.0,ml,5.0,138,0
+2026-10-30 23:06:11,"74 km SSE of McGrath, Alaska",2.9,ml,5.0,129,0
+2026-10-30 22:53:01,"54 km WNW of Anchor Point, Alaska",3.1,ml,102.5,148,0
+2026-10-30 22:46:57,"33 km NE of Mazo Cruz, Peru",4.6,mb,194.807,326,0
+2026-10-30 22:23:42,south of the Fiji Islands,4.3,mb,521.136,284,0
+2026-10-30 22:14:55,"222 km NW of Port-Olry, Vanuatu",4.7,mb,10.0,340,0
+2026-10-30 22:13:22,"102 km W of Petrolia, CA",2.78,md,10.0,119,0
+2026-10-30 21:29:49,"2 km ENE of Granite Falls, Washington",2.57,md,-0.31,102,0
+2026-10-30 21:15:19,"36 km E of Koseda, Japan",4.4,mb,35.0,298,0
+2026-10-30 20:54:16,"73 km SSW of Calama, Chile",4.1,mb,84.622,259,0
+2026-10-30 20:26:46,"37 km S of Nishinoomote, Japan",4.4,mb,48.533,298,0
+2026-10-30 20:14:53,"58 km NNW of Petersville, Alaska",2.7,ml,128.1,112,0
+2026-10-30 19:53:02,"7 km W of Dutch Harbor, Alaska",3.0,ml,11.013,138,0
+2026-10-30 19:32:25,"101 km SSW of False Pass, Alaska",2.6,ml,14.5,104,0
+2026-10-30 19:29:40,"64 km WNW of Happy Valley, Alaska",2.5,ml,116.5,96,0
+2026-10-30 19:13:55,"120 km N of Cruz Bay, U.S. Virgin Islands",3.39,md,58.16,177,0
+2026-10-30 19:11:23,"14 km SE of Eureka Roadhouse, Alaska",4.4,ml,19.1,317,0
+2026-10-30 18:01:10,"236 km ESE of Zyryanka, Russia",4.5,mb,10.0,312,0
+2026-10-30 17:44:44,"44 km W of Anchor Point, Alaska",2.7,ml,91.5,112,0
+2026-10-30 17:32:46,"108 km SSE of Sand Point, Alaska",3.0,ml,20.387,138,0
+2026-10-30 17:06:26,"7 km NE of Tago, Philippines",4.6,mb,10.0,326,0
+2026-10-30 16:54:42,"269 km NNE of Lospalos, Timor Leste",4.2,mb,360.9,271,0
+2026-10-30 16:48:49,"287 km E of Levuka, Fiji",4.3,mb,617.575,284,0
+2026-10-30 16:43:25,"86 km WSW of Puerto Madero, Mexico",4.1,mb,35.0,259,0
+2026-10-30 15:51:14,"20 km NE of False Pass, Alaska",2.8,ml,119.759,121,0
+2026-10-30 15:45:49,"32 km SE of Bodie, CA",2.68,md,13.69,111,0
